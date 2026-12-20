@@ -10,11 +10,11 @@
 <style>
 /* 스피큘 상세페이지(v3) 컴포넌트·토큰 체계를 마이온도 버건디로 치환 */
 :root{
-  --navy:#141414; --brand:#6B1530; --brand2:#8A2A45; --sky:#FFFFFF; --cream:#FFF6F0;
+  --navy:#141414; --brand:#3AC1C9; --brand2:#16ACA0; --sky:#FFFFFF; --cream:#FFF6F0;
   --brand-deep:#1E1E1E;
-  --text-black:#24141A; --text-dark:#4A3A40; --text-gray:#7A6C71; --text-light:#A89BA0;
-  --line:#EADFE2; --line-soft:#F2EBED;
-  --bg:#FFFFFF; --bg-soft:#F7EEF0; --bg-gray:#F4F4F4;
+  --text-black:#1C2627; --text-dark:#3A494A; --text-gray:#6C797A; --text-light:#9BA7A8;
+  --line:#DFE9EA; --line-soft:#EBF2F2;
+  --bg:#FFFFFF; --bg-soft:#EEF6F7; --bg-gray:#F4F4F4;
   --radius:16px; --pad-section:76px 20px 52px;
   --font-sans:'Pretendard Variable','Pretendard','Apple SD Gothic Neo',-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',Roboto,'Noto Sans KR',sans-serif;
 }
@@ -22,7 +22,7 @@
 html{background:#3A3A3A}
 html,body{width:100%;overflow-x:hidden}
 body{-webkit-font-smoothing:antialiased;color:var(--text-black);background:var(--bg);line-height:1.65;
-  word-break:keep-all;letter-spacing:-.01em;max-width:480px;margin:0 auto;box-shadow:0 0 30px rgba(80,20,40,.12)}
+  word-break:keep-all;letter-spacing:-.01em;max-width:480px;margin:0 auto;box-shadow:0 0 30px rgba(18,84,88,.12)}
 img,video{display:block;max-width:100%}
 video{width:100%}
 ul{list-style:none}
@@ -32,7 +32,7 @@ section{padding:var(--pad-section);background:#fff}
 .section-subtitle{font-size:14px;color:var(--text-gray);text-align:center;margin-bottom:28px;line-height:1.6}
 .eyebrow{font-size:12.5px;color:var(--text-gray);text-align:center;margin-bottom:8px;letter-spacing:.14em;font-weight:400}
 .note{font-size:11.5px;color:var(--text-light);margin-top:8px;line-height:1.55}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(107,21,48,.06)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 6px 18px rgba(58,193,201,.06)}
 
 /* 검토 모드(?review) */
 .rvnote{display:none}
@@ -66,7 +66,7 @@ section.intro-sec{position:relative;overflow:hidden;background:#141414;color:#ff
 .it-only b{font-weight:700}
 .it-me{margin-top:18px;font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
 .it-me span{position:relative;display:inline-block}
-.it-me span::before,.it-me span::after{content:"";position:absolute;bottom:2px;height:5px;background:#D9535F;border-radius:2px;transform:scaleX(0);transition:transform .7s .6s ease}
+.it-me span::before,.it-me span::after{content:"";position:absolute;bottom:2px;height:5px;background:#3AC1C9;border-radius:2px;transform:scaleX(0);transition:transform .7s .6s ease}
 .it-me span::before{left:0;bottom:0;width:100%;transform-origin:left}
 .it-me span::after{display:none}
 .it-me.shown span::before,.it-me.shown span::after{transform:scaleX(1)}
@@ -124,7 +124,7 @@ section.founder{position:relative;padding-bottom:186px !important;overflow:hidde
 .sub-inner:not(.daily-inner)::after{background:linear-gradient(to top,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 30%,rgba(0,0,0,.2) 65%,rgba(0,0,0,0) 100%);height:34%}
 .sub-eyebrow{font-size:17px;font-weight:400;line-height:1.7;letter-spacing:-.02em;text-shadow:0 2px 16px rgba(0,0,0,.6)}
 .sub-eyebrow strong{font-weight:800}
-section.daily .sub-eyebrow{font-weight:300;color:#D6D0D2;letter-spacing:.06em}
+section.daily .sub-eyebrow{font-weight:300;color:#D0D6D6;letter-spacing:.06em}
 .sub-logo{flex:1;display:flex;align-items:center;justify-content:center;padding:30px 0 90px}
 .sub-logo img{width:150px;height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.55))}
 .sub-title{margin-top:16px;font-size:34px;font-weight:400;line-height:1.22;letter-spacing:-.01em;text-shadow:0 3px 20px rgba(20,20,20,.6)}
@@ -142,20 +142,20 @@ section.result-sec{position:relative;overflow-x:clip;background:#000;color:#fff;
 .rs-pair figcaption{position:absolute;left:8px;top:8px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:700}
 .rs-pair figcaption.on{background:var(--brand)}
 .rs-scale{display:flex;align-items:center;gap:8px;margin:12px auto 0;max-width:260px;font-size:10.5px;font-weight:700;color:var(--text-gray);letter-spacing:.08em}
-.rs-scale i{flex:1;height:7px;border-radius:4px;background:linear-gradient(90deg,#10043a,#68098c,#cc2854,#f6800c,#fedb46,#fffff0)}
+.rs-scale i{flex:1;height:7px;border-radius:4px;background:linear-gradient(90deg,#16ACA0,#3AC1C9,#FBE276,#F79259,#F04E23)}
 .rs-cap{margin-top:8px;font-size:11.5px;color:var(--text-light)}
-.rs-card{margin-top:22px;padding:30px 20px 26px;background:#fff;border-radius:0;box-shadow:0 10px 26px rgba(80,20,40,.06)}
+.rs-card{margin-top:22px;padding:30px 20px 26px;background:#fff;border-radius:0;box-shadow:0 10px 26px rgba(18,84,88,.06)}
 .rs-name{font-size:19px;font-weight:800;letter-spacing:-.02em}
 .rs-delta{margin-top:6px;font-size:20px;font-weight:700;color:var(--text-black)}
 .rs-delta b{font-size:46px;font-weight:800;letter-spacing:-.03em}
 .rs-meta{margin-top:6px;font-size:13.5px;color:var(--text-gray);line-height:1.6}
-.rs-chart{position:relative;display:flex;align-items:flex-end;gap:5px;height:170px;margin-top:22px;padding:0 2px 0 40px;border-bottom:1.4px solid #D9CDD1}
-.rs-bar{position:relative;flex:1;height:0;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#8A2A45,#6B1530);transition:height 1s cubic-bezier(.2,.8,.2,1)}
+.rs-chart{position:relative;display:flex;align-items:flex-end;gap:5px;height:170px;margin-top:22px;padding:0 2px 0 40px;border-bottom:1.4px solid #CDD8D9}
+.rs-bar{position:relative;flex:1;height:0;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#16ACA0,#3AC1C9);transition:height 1s cubic-bezier(.2,.8,.2,1)}
 .rs-chart.shown .rs-bar{height:var(--h)}
 .rs-bar span{position:absolute;left:50%;top:-18px;transform:translateX(-50%);font-size:9.5px;font-weight:700;color:var(--text-black);white-space:nowrap;opacity:0;transition:opacity .4s 1s}
 .rs-chart.shown .rs-bar span{opacity:1}
 .rs-ref{position:absolute;left:40px;right:0;bottom:25%;border-top:0;z-index:1;pointer-events:none}
-.rs-ref span{position:absolute;left:-40px;top:-6px;font-size:10px;font-weight:700;color:#7A6C71;line-height:1}
+.rs-ref span{position:absolute;left:-40px;top:-6px;font-size:10px;font-weight:700;color:#6C797A;line-height:1}
 .rs-axis{display:flex;justify-content:space-between;margin-top:6px;padding-left:40px;font-size:10.5px;color:var(--text-light)}
 .rs-strip{margin:22px -20px 0;display:grid;gap:6px;overflow:hidden}
 .rs-row{overflow:hidden}
@@ -174,7 +174,7 @@ section.result-sec{position:relative;overflow-x:clip;background:#000;color:#fff;
 .rs-curve{stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 1.8s ease}
 .rs-line.shown .rs-curve{stroke-dashoffset:0}
 .rs-curve2{transition-delay:1.3s}
-.rs-tip{margin-top:14px;padding:14px 16px;border-radius:0;background:#fff;border:1px solid #D9D4D6;font-size:13.5px;line-height:1.6;color:var(--text-gray)}
+.rs-tip{margin-top:14px;padding:14px 16px;border-radius:0;background:#fff;border:1px solid #D4D9D9;font-size:13.5px;line-height:1.6;color:var(--text-gray)}
 .rs-tip strong{color:var(--text-black)}
 .rs-note{margin-top:18px;text-align:left}
 section.result-sec .rs-max,section.result-sec .rs-title{color:#fff}
@@ -204,7 +204,7 @@ section.summary{background:#fff;padding:60px 20px 56px;text-align:center}
 .summary .lead strong{color:var(--text-black)}
 .syn{display:flex;align-items:flex-start;justify-content:center;gap:8px;margin-top:30px}
 .syn-item{width:150px}
-.syn-circle{width:150px;height:150px;border-radius:50%;overflow:hidden;box-shadow:0 10px 26px rgba(80,20,40,.14)}
+.syn-circle{width:150px;height:150px;border-radius:50%;overflow:hidden;box-shadow:0 10px 26px rgba(18,84,88,.14)}
 .syn-circle img{width:100%;height:100%;object-fit:cover}
 .syn-plus{margin-top:66px;font-size:22px;font-weight:800;color:var(--text-black)}
 .syn-step{margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--text-light)}
@@ -225,11 +225,11 @@ section.reviews{padding:0 18px 46px;background:linear-gradient(to bottom,#F4F4F4
     url('img/review_top_body.jpg') center bottom / 100% auto no-repeat;
   -webkit-mask-image:linear-gradient(to bottom,#000 84%,rgba(0,0,0,.5) 94%,transparent 100%);
   mask-image:linear-gradient(to bottom,#000 84%,rgba(0,0,0,.5) 94%,transparent 100%)}
-.rv-eyebrow{font-size:15px;font-weight:300;letter-spacing:.06em;color:#D6D0D2;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.rv-eyebrow{font-size:15px;font-weight:300;letter-spacing:.06em;color:#D0D6D6;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .rv-title{margin-top:12px;font-size:29px;font-weight:400;color:#fff;letter-spacing:-.03em;line-height:1.35;text-shadow:0 3px 16px rgba(0,0,0,.38)}
 .rv-title strong{color:#fff;font-weight:800}
 .rv{margin-bottom:34px}
-.rv-img{aspect-ratio:482/279;background:#D9D2D4 center / cover no-repeat}
+.rv-img{aspect-ratio:482/279;background:#D2D9D9 center / cover no-repeat}
 .rv-stars{margin-top:14px;font-size:13px;letter-spacing:3px;color:#F5B800}
 .rv-who{margin-top:8px;font-size:13.5px;color:#8A8F96}
 .rv-text{margin-top:10px;font-size:15.5px;color:#222;line-height:1.6;letter-spacing:-.02em}
@@ -242,7 +242,7 @@ section.worry{padding:60px 20px 56px;background:#fff;text-align:center}
 .wp-list{display:flex;flex-direction:column;gap:28px;margin-top:8px}
 .wp{display:flex;align-items:center;gap:18px;text-align:left}
 .wp.r{flex-direction:row-reverse}
-.wp-img{flex:0 0 42%;aspect-ratio:4/5;margin:0;border-radius:0;overflow:hidden;background:#EDE3E6}
+.wp-img{flex:0 0 42%;aspect-ratio:4/5;margin:0;border-radius:0;overflow:hidden;background:#E3ECED}
 .wp-img img{width:100%;height:100%;object-fit:cover;display:block}
 .wp-txt{flex:1;padding:4px 2px}
 .wp.r .wp-txt{padding-left:6px}
@@ -285,21 +285,21 @@ section.worry{padding:60px 20px 56px;background:#fff;text-align:center}
 .u1-title{font-size:32px}
 .u1-lead{margin-top:6px;font-size:15px;line-height:1.75;color:var(--text-gray)}
 .u1-lead strong{color:var(--text-black);font-weight:700}
-.u1-thermo{position:relative;display:flex;gap:16px;margin:26px auto 0;padding:26px 18px 22px;background:#fff;border:1px solid #EFE3E7;border-radius:20px;box-shadow:0 10px 26px rgba(80,20,40,.08);text-align:left}
+.u1-thermo{position:relative;display:flex;gap:16px;margin:26px auto 0;padding:26px 18px 22px;background:#fff;border:1px solid #E3EEEF;border-radius:20px;box-shadow:0 10px 26px rgba(18,84,88,.08);text-align:left}
 .tm-col{position:relative;flex:none;width:64px;padding-left:22px}
-.tm-tube{position:relative;width:22px;height:300px;margin-left:8px;border-radius:12px 12px 0 0;background:var(--bg-gray);border:1.5px solid #E2D6DA;border-bottom:0}
-.tm-fill{position:absolute;left:4px;right:4px;bottom:0;height:50%;border-radius:8px 8px 0 0;background:linear-gradient(to top,#7FA2D9 0%,#8A2A45 55%,#6B1530 100%);background-size:100% 300px;background-position:bottom;transition:height 2.2s cubic-bezier(.3,.7,.2,1) .4s}
+.tm-tube{position:relative;width:22px;height:300px;margin-left:8px;border-radius:12px 12px 0 0;background:var(--bg-gray);border:1.5px solid #D6E1E2;border-bottom:0}
+.tm-fill{position:absolute;left:4px;right:4px;bottom:0;height:50%;border-radius:8px 8px 0 0;background:linear-gradient(to top,#7FA2D9 0%,#16ACA0 55%,#3AC1C9 100%);background-size:100% 300px;background-position:bottom;transition:height 2.2s cubic-bezier(.3,.7,.2,1) .4s}
 .u1-thermo.shown .tm-fill{height:83.33%}
-.tm-bulb{width:38px;height:38px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#D9748F,#6B1530 70%);border:1.5px solid #E2D6DA}
+.tm-bulb{width:38px;height:38px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#8FD9DE,#3AC1C9 70%);border:1.5px solid #D6E1E2}
 .tm-ticks{position:absolute;left:0;top:0;height:300px}
 .tm-ticks span{position:absolute;left:0;transform:translateY(50%);font-size:10.5px;font-weight:700;color:var(--text-light)}
-.tm-bub{position:absolute;left:calc(100% + 10px);top:-14px;white-space:nowrap;padding:4px 10px;border-radius:999px;background:var(--brand);color:#fff;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(107,21,48,.25)}
+.tm-bub{position:absolute;left:calc(100% + 10px);top:-14px;white-space:nowrap;padding:4px 10px;border-radius:999px;background:var(--brand);color:#fff;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(58,193,201,.25)}
 .tm-bub::before{content:"";position:absolute;left:-5px;top:50%;margin-top:-5px;border:5px solid transparent;border-left:0;border-right-color:var(--brand)}
 .tm-num{font-size:17px}
 .tm-zones{flex:1;display:flex;flex-direction:column;height:300px;padding-left:60px;list-style:none}
 .tm-zones li{display:flex;flex-direction:column;justify-content:center;padding:0 12px;border-left:3px solid;font-size:12.5px;line-height:1.4;color:var(--text-gray);opacity:.55;transition:opacity .6s,background .6s}
 .tm-zones li b{font-size:13.5px;color:var(--text-black)}
-.tm-zones .z4{flex:2;border-color:var(--brand)}.tm-zones .z3{flex:1;border-color:#D9748F}.tm-zones .z2{flex:1;border-color:#B8B4D6}.tm-zones .z1{flex:2;border-color:#7FA2D9}
+.tm-zones .z4{flex:2;border-color:var(--brand)}.tm-zones .z3{flex:1;border-color:#8FD9DE}.tm-zones .z2{flex:1;border-color:#B8B4D6}.tm-zones .z1{flex:2;border-color:#7FA2D9}
 .u1-thermo.shown .tm-zones .z4{opacity:1;background:linear-gradient(90deg,var(--bg-soft),transparent);transition-delay:2.2s}
 .u1-thermo.shown .tm-zones .z4 span{color:var(--text-black);font-weight:700}
 .tm-plus{position:absolute;right:16px;top:30px;padding:6px 14px;border-radius:999px;background:var(--brand);color:#fff;font-size:15px;font-weight:800;opacity:0;transform:scale(.6);transition:opacity .5s 2.4s,transform .5s cubic-bezier(.3,1.6,.5,1) 2.4s}
@@ -352,25 +352,25 @@ section.worry{padding:60px 20px 56px;background:#fff;text-align:center}
 .cause-note{margin:-6px 0 34px}
 section.cause-sec{padding-bottom:0;background:var(--bg-gray);text-align:center}
 .cz-title{font-size:30px}
-.cz-card{margin-top:16px;padding:22px 16px 8px;background:#fff;border-radius:20px;box-shadow:0 10px 26px rgba(80,20,40,.06);text-align:left}
+.cz-card{margin-top:16px;padding:22px 16px 8px;background:#fff;border-radius:20px;box-shadow:0 10px 26px rgba(18,84,88,.06);text-align:left}
 .cz-head{display:flex;align-items:center;gap:12px;padding:0 4px 14px}
 .cz-head .cause-ic{width:46px;height:46px;flex:none}
 .cz-head .cause-ic svg{width:28px;height:28px}
 .cz-head h3{font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--text-black)}
 .cz-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line-soft)}
-.cz-img{flex:0 0 34%;aspect-ratio:1;margin:0;border-radius:14px;overflow:hidden;background:#EDE3E6}
+.cz-img{flex:0 0 34%;aspect-ratio:1;margin:0;border-radius:14px;overflow:hidden;background:#E3ECED}
 .cz-img img{width:100%;height:100%;object-fit:cover;display:block}
 .cz-txt{flex:1}
 .cz-txt b{display:block;font-size:16.5px;font-weight:800;line-height:1.4;letter-spacing:-.03em;color:var(--text-black);word-break:keep-all}
 .cz-q{margin-top:8px;font-size:13px;line-height:1.55;color:var(--text-dark);word-break:keep-all}
 .cz-src{display:block;margin-top:4px;font-size:11px;color:var(--text-light)}
 .cz-note{margin:14px 0 40px;text-align:center}
-.cause-sec .cause-card.key{margin:0 0 24px;padding:28px 16px 22px;background:#fff;border-radius:20px;box-shadow:0 10px 26px rgba(80,20,40,.06)}
+.cause-sec .cause-card.key{margin:0 0 24px;padding:28px 16px 22px;background:#fff;border-radius:20px;box-shadow:0 10px 26px rgba(18,84,88,.06)}
 .cause-sec .cause-card.key .cause-title{margin-top:0}
 .cause-sec .cause-card.key .cause-body{padding:0 4px}
 .cause-quote{margin-top:16px;padding:16px 18px;background:var(--bg-soft);border-left:3px solid var(--brand);text-align:left;font-size:14.5px;line-height:1.65;color:#333}
 .cause-quote strong{color:var(--text-black);font-weight:800}
-.cause-quote span{display:block;margin-top:6px;font-size:12px;color:#8a7c81}
+.cause-quote span{display:block;margin-top:6px;font-size:12px;color:#7C898A}
 
 /* 원인 카드 */
 .cause-card{margin-bottom:52px;text-align:center}
@@ -388,7 +388,7 @@ section.conclusion{background:var(--navy);padding:52px 20px 56px;color:#fff}
 .cc-img{margin-top:28px;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.08)}
 .cc-next{margin-top:30px}
 .cc-note{margin-top:14px;text-align:center;font-size:11.5px;color:rgba(255,255,255,.6);line-height:1.55}
-.cause-ic{width:60px;height:60px;color:var(--text-black);border-color:rgba(107,21,48,.35);background:#fff}
+.cause-ic{width:60px;height:60px;color:var(--text-black);border-color:rgba(58,193,201,.35);background:#fff}
 .cause-ic svg{width:38px;height:38px;overflow:visible}
 .cause-card.key .cause-ic{color:#fff}
 .ci-steam path{animation:ciSteam 2.4s ease-in-out infinite}
@@ -411,15 +411,15 @@ section.conclusion{background:var(--navy);padding:52px 20px 56px;color:#fff}
 .hg-cap{font-size:13px;font-weight:800;color:var(--text-black);margin-bottom:14px}
 .hg-row+.hg-row{margin-top:16px}
 .hg-top{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}
-.hg-top b{font-weight:800;color:#24141A}.hg-top span{font-weight:800;color:var(--text-black);font-size:14px}
+.hg-top b{font-weight:800;color:#1C2627}.hg-top span{font-weight:800;color:var(--text-black);font-size:14px}
 .hg-track{position:relative;height:12px;margin-top:6px;border-radius:6px;background:#fff;overflow:hidden}
 .hg-track i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
-.hg-bar{background:linear-gradient(90deg,#8A2A45,#6B1530)}
-.hg-ext{background:repeating-linear-gradient(135deg,rgba(107,21,48,.28) 0 4px,rgba(107,21,48,.12) 4px 8px)}
+.hg-bar{background:linear-gradient(90deg,#16ACA0,#3AC1C9)}
+.hg-ext{background:repeating-linear-gradient(135deg,rgba(58,193,201,.28) 0 4px,rgba(58,193,201,.12) 4px 8px)}
 .hg.shown .hg-track i{width:var(--w)}
 .hg-sub{margin-top:5px;font-size:12px;color:var(--text-gray);line-height:1.5}
-.hg-sub em{font-style:normal;font-weight:700;color:#24141A}
-.hg-axis{display:flex;justify-content:space-between;margin-top:12px;padding-top:6px;border-top:1px solid #D9CDD1;font-size:10.5px;color:var(--text-light)}
+.hg-sub em{font-style:normal;font-weight:700;color:#1C2627}
+.hg-axis{display:flex;justify-content:space-between;margin-top:12px;padding-top:6px;border-top:1px solid #CDD8D9;font-size:10.5px;color:var(--text-light)}
 .hg-src{margin:14px 0 0;padding-left:14px;font-size:10.5px;line-height:1.55;color:var(--text-light)}
 .hg-src li+li{margin-top:3px}
 .hg-note{margin-top:8px;font-size:10.5px;line-height:1.5;color:var(--text-light)}
@@ -477,27 +477,27 @@ section.step-sec{background:var(--navy);color:#fff}
 .cmp-title{font-size:34px;line-height:1.35}
 .cmp-wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin-top:70px}
 .cmp-head{position:absolute;top:-56px;width:112px;height:112px;border-radius:50%;background:#fff;overflow:hidden;z-index:2}
-.cmp-head.base{left:25%;transform:translateX(-50%);border:1.5px solid #D6CFD1;display:flex;align-items:center;justify-content:center;background:#F4F2F2}
+.cmp-head.base{left:25%;transform:translateX(-50%);border:1.5px solid #CFD6D6;display:flex;align-items:center;justify-content:center;background:#F4F2F2}
 .cmp-head.dia{left:75%;transform:translateX(-50%);border:1.5px solid var(--brand)}
 .cmp-head img{width:100%;height:100%;object-fit:cover}
 .cmp-head.base svg{width:58%;height:auto}
 .cmp-glow{position:absolute;left:calc(50% + 6px);right:0;top:0;bottom:0;border-radius:20px;z-index:0;animation:cmp-pulse 3.4s ease-in-out infinite}
-@keyframes cmp-pulse{0%,100%{box-shadow:0 0 18px 2px rgba(192,74,107,.22)}50%{box-shadow:0 0 30px 8px rgba(192,74,107,.38)}}
+@keyframes cmp-pulse{0%,100%{box-shadow:0 0 18px 2px rgba(74,184,192,.22)}50%{box-shadow:0 0 30px 8px rgba(74,184,192,.38)}}
 @media (prefers-reduced-motion:reduce){.cmp-glow{animation:none}}
 .cmp-cell{position:relative;z-index:1;background:#fff;padding:16px 10px;text-align:center;font-size:13.5px;font-weight:700;line-height:1.45}
-.cmp-cell.base{border-left:1.5px solid #D6CFD1;border-right:1.5px solid #D6CFD1;color:#8F8589}
+.cmp-cell.base{border-left:1.5px solid #CFD6D6;border-right:1.5px solid #CFD6D6;color:#858E8F}
 .cmp-cell.dia{border-left:1.5px solid var(--brand);border-right:1.5px solid var(--brand);color:var(--text-black)}
 .cmp-cell.first{padding-top:72px;border-radius:20px 20px 0 0}
-.cmp-cell.base.first{border-top:1.5px solid #D6CFD1}
+.cmp-cell.base.first{border-top:1.5px solid #CFD6D6}
 .cmp-cell.dia.first{border-top:1.5px solid var(--brand)}
 .cmp-cell.last{padding-bottom:24px;border-radius:0 0 20px 20px}
-.cmp-cell.base.last{border-bottom:1.5px solid #D6CFD1}
+.cmp-cell.base.last{border-bottom:1.5px solid #CFD6D6}
 .cmp-cell.dia.last{border-bottom:1.5px solid var(--brand)}
 .cmp-cell.title{font-size:16px;font-weight:800;padding-bottom:18px}
-.cmp-cell.base.title{color:#6E6468}
+.cmp-cell.base.title{color:#646D6E}
 .cmp-cell.dia.title{color:var(--brand-deep)}
-.cmp-cell:not(.first)::before{content:"";position:absolute;left:14px;right:14px;top:0;border-top:1px dotted #DDD4D7}
-.cmp-cell.dia:not(.first)::before{border-top-color:rgba(107,21,48,.3)}
+.cmp-cell:not(.first)::before{content:"";position:absolute;left:14px;right:14px;top:0;border-top:1px dotted #D4DCDD}
+.cmp-cell.dia:not(.first)::before{border-top-color:rgba(58,193,201,.3)}
 .cmp-note{margin-top:34px}
 
 /* 소재 구조 도해 (스피큘 3중 코팅 도해 구조) */
@@ -514,8 +514,8 @@ section.spic-sec .section-title strong{color:var(--sky)}
 .sp-item:last-of-type{margin-bottom:0}
 .sp-item.right{margin-left:auto;text-align:left}
 .sp-item.left{margin-right:auto;text-align:right}
-.sp-item.c1{color:#F2B9C9}.sp-item.c2{color:#9AA1A8}.sp-item.c3{color:#E8C25A}.sp-item.c4{color:#63B6C7}
-.sp-item.c5{color:#9B93D6}.sp-item.c6{color:#E58A9F}.sp-item.c7{color:#D9A066}
+.sp-item.c1{color:#C3E6E8}.sp-item.c2{color:#9AA1A8}.sp-item.c3{color:#E8C25A}.sp-item.c4{color:#63B6C7}
+.sp-item.c5{color:#9B93D6}.sp-item.c6{color:#8ADFE5}.sp-item.c7{color:#D9A066}
 .sp-thumb{position:relative;width:52px;height:52px;border-radius:50%;border:2px solid currentColor;overflow:hidden;
   display:inline-flex;align-items:center;justify-content:center;background:#1E1E1E center / cover no-repeat;
   font-size:17px;font-weight:800;color:#fff;letter-spacing:-.02em}
@@ -557,11 +557,11 @@ section.how-sec{background:var(--bg-gray)}
 .h1p{opacity:0;animation:h1move 2.4s cubic-bezier(.45,0,.3,1) infinite}
 @keyframes h1move{0%{transform:translateX(110px);opacity:0}25%{opacity:1}80%{transform:translateX(226px);opacity:.9}100%{transform:translateX(226px);opacity:0}}
 .s1 .hd{animation:hdglow 2.4s ease-in-out infinite}
-@keyframes hdglow{0%,55%{filter:none}80%{filter:brightness(1.5) drop-shadow(0 0 4px #FF6A8F)}100%{filter:none}}
+@keyframes hdglow{0%,55%{filter:none}80%{filter:brightness(1.5) drop-shadow(0 0 4px #7FE3EA)}100%{filter:none}}
 .h2w{opacity:0;transform-box:view-box;animation:h2move 2.4s ease-out infinite}
 @keyframes h2move{0%{transform:translateX(0) scaleX(.15);opacity:0}20%{opacity:.95}100%{transform:translateX(-46px) scaleX(1);opacity:0}}
 .s2 .hd{animation:hdpulse 1.2s ease-in-out infinite}
-@keyframes hdpulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.6) drop-shadow(0 0 5px #FF6A8F)}}
+@keyframes hdpulse{0%,100%{filter:brightness(1)}50%{filter:brightness(1.6) drop-shadow(0 0 5px #7FE3EA)}}
 .h3c{opacity:0;animation:h3move 1.8s linear infinite}
 @keyframes h3move{0%{transform:translateX(212px);opacity:0}15%{opacity:1}85%{opacity:.85}100%{transform:translateX(40px);opacity:0}}
 .h3h{transform-origin:70px 150px;animation:h3heat 3.2s ease-in-out infinite}
@@ -630,7 +630,7 @@ section.evi-sec{background:var(--bg-gray)}
 .doc-slider{margin:22px -20px 0}
 .doc-viewport{overflow:hidden;padding:4px 0 10px}
 .doc-track{display:flex;gap:12px;touch-action:pan-y;transition:transform .55s cubic-bezier(.22,1,.36,1)}
-.doc-card{flex:0 0 70%;min-height:250px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px rgba(80,20,40,.08);
+.doc-card{flex:0 0 70%;min-height:250px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 24px rgba(18,84,88,.08);
   padding:24px 20px;display:flex;flex-direction:column;position:relative;overflow:hidden;text-align:left}
 .doc-card.doc-img-card{padding:10px;min-height:0;aspect-ratio:3/4;align-items:center;justify-content:center;background:#fff}
 .doc-img-card img{width:100%;height:100%;object-fit:contain}
@@ -642,12 +642,12 @@ section.evi-sec{background:var(--bg-gray)}
 .doc-cap-title{font-size:19px;font-weight:800;letter-spacing:-.03em}
 .doc-cap-body{margin-top:6px;font-size:13.5px;color:var(--text-gray);line-height:1.6}
 .doc-dots{display:flex;justify-content:center;gap:6px;margin-top:14px}
-.doc-dots b{width:6px;height:6px;border-radius:50%;background:#D9CDD1;transition:width .3s ease,background .3s ease}
+.doc-dots b{width:6px;height:6px;border-radius:50%;background:#CDD8D9;transition:width .3s ease,background .3s ease}
 .doc-dots b.on{width:18px;background:var(--brand)}
 .sf-list{display:flex;flex-direction:column;gap:0;margin-top:26px;text-align:left;border-top:1px solid #DDD}
 .sf-item{display:grid;grid-template-columns:38% 1fr;column-gap:16px;padding:22px 0;border-bottom:1px solid #DDD}
 .sf-q{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin-bottom:14px;font-size:15px;font-weight:700;color:var(--text-gray)}
-.sf-q span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#EFE3E7;color:var(--text-black);font-size:12px;font-weight:800}
+.sf-q span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#E3EEEF;color:var(--text-black);font-size:12px;font-weight:800}
 .sf-docs{grid-column:1;grid-row:2;display:flex;flex-direction:column;gap:8px;margin:0;padding:0}
 .sf-a{grid-column:2;grid-row:2;display:flex;gap:8px;align-self:start}
 .sf-item:not(:has(.sf-docs)) .sf-a{grid-column:1/-1}
@@ -661,13 +661,13 @@ section.evi-sec{background:var(--bg-gray)}
 .sf-note{text-align:left;margin-top:12px}
 .evi-sec .rs-eyebrow{text-align:center}
 .evi-sec .section-subtitle strong{display:inline-block;margin-bottom:4px;font-size:16px;font-weight:800;color:var(--text-black)}
-.pt-box{text-align:center;margin-top:30px;padding:24px 16px 18px;background:#fff;border-radius:18px;box-shadow:0 8px 22px rgba(80,20,40,.06)}
+.pt-box{text-align:center;margin-top:30px;padding:24px 16px 18px;background:#fff;border-radius:18px;box-shadow:0 8px 22px rgba(18,84,88,.06)}
 .pt-head{font-size:20px;font-weight:700;letter-spacing:-.03em}
 .pt-head strong{color:var(--text-black);font-weight:800}
 .pt-sub{margin-top:4px;font-size:13px;color:var(--text-gray)}
 .pt-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;margin-top:18px}
 .pt-grid figure{flex:0 0 calc((100% - 16px)/3);margin:0}
-.pt-grid img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#FAF7F8;border:1px solid var(--line);border-radius:8px;padding:4px;display:block}
+.pt-grid img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#F7FAFA;border:1px solid var(--line);border-radius:8px;padding:4px;display:block}
 .pt-grid figcaption{margin-top:6px;font-size:10.5px;line-height:1.4;color:var(--text-gray)}
 .pt-grid figcaption b{display:block;font-size:12px;color:#111}
 .tests{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
@@ -822,7 +822,7 @@ section.why-sec .section-title strong{color:#fff}
 .ac-chart{display:flex;justify-content:space-around;align-items:flex-end;height:130px;margin-top:12px}
 .ac-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;width:30%}
 .ac-v{font-size:13.5px;font-weight:800;color:var(--text-black);margin-bottom:6px}
-.ac-b{display:block;width:34px;height:0;background:#C9BFC2;border-radius:6px 6px 0 0;transition:height 1s cubic-bezier(.3,.9,.3,1)}
+.ac-b{display:block;width:34px;height:0;background:#BFC8C9;border-radius:6px 6px 0 0;transition:height 1s cubic-bezier(.3,.9,.3,1)}
 .ac-col.hot .ac-b{background:linear-gradient(to top,#F7873A,#E9383F)}.ac-col.hot .ac-v{color:#E9383F}
 .ac.shown .ac-b{height:calc(var(--h)*.8)}
 .ac.shown .ac-col:nth-child(2) .ac-b{transition-delay:.3s}.ac.shown .ac-col:nth-child(3) .ac-b{transition-delay:.9s}
@@ -838,7 +838,7 @@ section.why-sec .section-title strong{color:#fff}
 .ac2-row.on .ac2-top b,.ac2-row.on .ac2-top span{color:var(--text-black)}.ac2-row.on .ac2-top span{font-size:18px;color:#E9383F}
 .ac2-track{position:relative;height:16px;margin-top:8px;border-radius:8px;background:rgba(0,0,0,.06);overflow:hidden}
 .ac2-bar{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;transition:width 2s cubic-bezier(.3,.8,.3,1)}
-.ac2-bar.base{background:#B9B0B3;min-width:0}.ac2-bar.my{background:linear-gradient(90deg,#F7873A,#E9383F);transition-delay:.4s}
+.ac2-bar.base{background:#B0B8B9;min-width:0}.ac2-bar.my{background:linear-gradient(90deg,#F7873A,#E9383F);transition-delay:.4s}
 .ac2.shown .ac2-bar{width:var(--w)}.ac2.shown .ac2-bar.base{width:max(var(--w),8px)}
 .ac2-sub{margin-top:6px;font-size:12.5px;color:var(--text-gray)}
 .ac2-axis{display:flex;justify-content:space-between;margin-top:10px;font-size:11px;color:var(--text-light)}
@@ -850,7 +850,7 @@ section.why-sec .section-title strong{color:#fff}
 .vb-cols{position:absolute;left:40px;right:0;top:0;bottom:0;display:flex;justify-content:space-around;align-items:flex-end}
 .vb-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:22%;height:100%}
 .vb-v{font-size:13px;font-weight:800;color:#777;margin-bottom:6px;white-space:nowrap}
-.vb-b{display:block;width:38px;height:0;min-height:0;border-radius:6px 6px 0 0;background:#B9B0B3;transition:height 1.6s cubic-bezier(.3,.8,.3,1)}
+.vb-b{display:block;width:38px;height:0;min-height:0;border-radius:6px 6px 0 0;background:#B0B8B9;transition:height 1.6s cubic-bezier(.3,.8,.3,1)}
 .vb-n{display:flex;align-items:center;height:42px;font-size:12.5px;line-height:1.3;color:var(--text-gray);text-align:center}
 .vb-col.my .vb-b{width:46px;background:linear-gradient(to top,#F7873A,#E9383F);transition-delay:.4s}
 .vb-col.my .vb-v{font-size:16px;color:#E9383F}.vb-col.my .vb-n{font-weight:800;color:var(--text-black)}
@@ -861,7 +861,7 @@ section.cause-sec{background:#fff!important}
 section.low-sec{padding-bottom:156px!important}
 /* cz 카드 움직이는 아이콘 */
 .cz-row .cz-txt{width:100%}
-.zi{display:block;width:48px;height:48px;margin:-4px 0 8px -4px;color:#6B1530}
+.zi{display:block;width:48px;height:48px;margin:-4px 0 8px -4px;color:#3AC1C9}
 .zi *{transform-box:fill-box}
 .zi-merc{transform-origin:50% 100%;animation:ziMerc 2.4s ease-in-out infinite}
 @keyframes ziMerc{0%,15%{transform:scaleY(1)}70%,100%{transform:scaleY(.25)}}
@@ -890,9 +890,9 @@ section.low-sec{padding-bottom:156px!important}
 /* cz 헤드 누끼 */
 .cause-sec .cz-head{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:170px;padding:0 0 18px}
 .cz-nk{position:relative;flex:none;width:180px;height:170px;margin-right:-6px;display:flex;align-items:center;justify-content:center}
-.cz-glow{position:absolute;left:50%;top:50%;width:230px;height:230px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(224,71,111,.38) 0%,rgba(163,37,74,.18) 38%,rgba(107,21,48,0) 70%);filter:blur(6px);animation:czGlow 5s ease-in-out infinite}
+.cz-glow{position:absolute;left:50%;top:50%;width:230px;height:230px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(71,214,224,.38) 0%,rgba(37,155,163,.18) 38%,rgba(58,193,201,0) 70%);filter:blur(6px);animation:czGlow 5s ease-in-out infinite}
 @keyframes czGlow{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.92)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}}
-.cz-nk img{position:relative;max-width:150px;max-height:150px;width:auto;height:auto;filter:drop-shadow(0 14px 18px rgba(80,20,40,.18));animation:czFloat 4s ease-in-out infinite}
+.cz-nk img{position:relative;max-width:150px;max-height:150px;width:auto;height:auto;filter:drop-shadow(0 14px 18px rgba(18,84,88,.18));animation:czFloat 4s ease-in-out infinite}
 @keyframes czFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .cause-sec .cz-head h3{font-size:26px}
 .cause-sec .cz-head{z-index:0}
@@ -1038,17 +1038,17 @@ section.pace-sec{background:var(--bg-gray)}
 .pc-row{background:#fff;border-radius:16px;padding:18px 16px 16px;text-align:left}
 .pc-row h3{font-size:15px;font-weight:800;letter-spacing:-.02em}
 .pc-row h3 span{font-weight:500;color:var(--text-gray);margin-left:6px;font-size:13px}
-.pc-bar{position:relative;margin-top:14px;height:12px;border-radius:99px;background:#ECE6E8}
+.pc-bar{position:relative;margin-top:14px;height:12px;border-radius:99px;background:#E6ECEC}
 .pc-bar i{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--brand2),var(--brand));transform:scaleX(0);transition:transform 1.4s cubic-bezier(.22,1,.36,1) .3s}
 .pc-bar i.a{left:50%;right:0;transform-origin:left}
 .pc-bar i.b{left:0;right:50%;transform-origin:left}
 .pc-row.shown .pc-bar i{transform:scaleX(1)}
-.pc-bar::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:#24141A;border-radius:2px}
+.pc-bar::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:#1C2627;border-radius:2px}
 .pc-tk{display:flex;justify-content:space-between;margin-top:6px;font-size:11px;color:var(--text-light)}
 .pc-row p{margin-top:10px;font-size:13.5px;color:var(--text-dark);line-height:1.6}
 .pc-row p b{color:#111}
 .pc-time{margin-top:28px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
-.pc-time::before{content:"";position:absolute;left:12.5%;right:12.5%;top:7px;height:2px;background:linear-gradient(90deg,var(--brand),rgba(107,21,48,.2))}
+.pc-time::before{content:"";position:absolute;left:12.5%;right:12.5%;top:7px;height:2px;background:linear-gradient(90deg,var(--brand),rgba(58,193,201,.2))}
 .pc-time div{position:relative}
 .pc-time i{display:block;width:16px;height:16px;margin:0 auto;border-radius:50%;background:#fff;border:3px solid var(--brand)}
 .pc-time b{display:block;margin-top:10px;font-size:15px;font-weight:800;letter-spacing:-.02em}
@@ -1063,7 +1063,7 @@ section.routine-sec{background:var(--bg-gray)}
 .rt-it.on .rt-ic{background:var(--brand);border-color:var(--brand)}
 .rt-ic svg{width:22px;height:22px}
 .rt-it h3{font-size:16px;font-weight:800;letter-spacing:-.02em}
-.rt-it h3 span{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:#24141A;border-radius:99px;padding:2px 9px;vertical-align:2px}
+.rt-it h3 span{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:#1C2627;border-radius:99px;padding:2px 9px;vertical-align:2px}
 .rt-it.off h3 span{background:#fff;color:var(--text-gray);border:1px solid var(--line)}
 .rt-it p{margin-top:2px;font-size:13.5px;color:var(--text-gray);line-height:1.55}
 .rt-steps{margin-top:6px;text-align:left}
@@ -1081,11 +1081,11 @@ section.skin-sec{background:var(--bg-gray)}
 .sk-card li span{display:block;font-size:12.5px;font-weight:500;color:var(--text-gray);margin-top:2px}
 .sk-card .sk-do{margin-top:14px;font-size:13.5px;color:var(--text-dark);line-height:1.6}
 .sk-card .sk-do b{color:#111}
-.sk-card.stop{border:1.5px solid #24141A}
+.sk-card.stop{border:1.5px solid #1C2627}
 section.life-sec{background:#fff}
 .lf-bars{margin-top:6px;display:grid;gap:18px;text-align:left}
 .lf-bars h3{font-size:14.5px;font-weight:800;display:flex;justify-content:space-between}
-.lf-bar{margin-top:8px;height:14px;border-radius:99px;background:#ECE6E8;overflow:hidden}
+.lf-bar{margin-top:8px;height:14px;border-radius:99px;background:#E6ECEC;overflow:hidden}
 .lf-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand2),var(--brand));transform:scaleX(0);transform-origin:left;transition:transform 1.3s cubic-bezier(.22,1,.36,1) .25s}
 .lf-bars .shown .lf-bar i{transform:scaleX(1)}
 .lf-ax{display:flex;justify-content:space-between;margin-top:6px;font-size:11px;color:var(--text-light)}
@@ -1093,19 +1093,19 @@ section.life-sec{background:#fff}
 .lf-msg b{color:#111}
 @media (prefers-reduced-motion:reduce){.pc-bar i,.lf-bar i{transform:none;transition:none}}
 /* [1b-2] 고객 질문 대화 (inside_variants V2) */
-section.ask-sec{padding:70px 15px 56px;background:#EFEBEC}
+section.ask-sec{padding:70px 15px 56px;background:#EBEFEF}
 section.ask-sec .chat{display:flex;flex-direction:column;gap:12px}
 section.ask-sec .b{max-width:82%;padding:14px 16px;border-radius:20px;font-size:15.5px;line-height:1.55;letter-spacing:-.02em;opacity:0;transform:translateY(10px);transition:.5s}
 section.ask-sec .b.show{opacity:1;transform:none}
-section.ask-sec .b.q{align-self:flex-end;background:#3A3034;color:#fff;border-bottom-right-radius:6px}
-section.ask-sec .b.a{align-self:flex-start;background:#fff;color:#24141A;border-bottom-left-radius:6px;box-shadow:0 6px 16px rgba(80,20,40,.06)}
+section.ask-sec .b.q{align-self:flex-end;background:#30393A;color:#fff;border-bottom-right-radius:6px}
+section.ask-sec .b.a{align-self:flex-start;background:#fff;color:#1C2627;border-bottom-left-radius:6px;box-shadow:0 6px 16px rgba(18,84,88,.06)}
 section.ask-sec .b.a b{font-weight:800}
-section.ask-sec .who{font-size:11.5px;color:#7A6C71;margin:0 6px -6px}
+section.ask-sec .who{font-size:11.5px;color:#6C797A;margin:0 6px -6px}
 section.ask-sec .who.r{align-self:flex-end}
 section.ask-sec .who.b{padding:0;background:none;box-shadow:none;font-size:11.5px}
 section.ask-sec .typing{align-self:flex-start;display:flex;gap:5px;padding:16px 18px;background:#fff;border-radius:20px;opacity:0;transition:.3s}
 section.ask-sec .typing.show{opacity:1}
-section.ask-sec .typing i{width:7px;height:7px;border-radius:50%;background:#B9AEB2;animation:ask-ty 1s infinite}
+section.ask-sec .typing i{width:7px;height:7px;border-radius:50%;background:#AEB8B9;animation:ask-ty 1s infinite}
 section.ask-sec .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes ask-ty{0%,100%{opacity:.3}50%{opacity:1}}
 section.ask-sec .ttl{margin-top:54px;text-align:center;font-size:30px;font-weight:400;line-height:1.32;letter-spacing:-.03em}
@@ -1117,55 +1117,55 @@ section.ask-sec .ph.play .glow{animation:ask-inw 5s ease-in-out infinite}
 @keyframes ask-inw{0%{opacity:0;transform:scale(.6)}50%,80%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.05)}}
 section.ask-sec .pin{position:absolute;display:flex;align-items:center;gap:8px}
 section.ask-sec .pin i{width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35);flex:none}
-section.ask-sec .pin span{background:rgba(255,255,255,.94);color:#24141A;font-size:13px;font-weight:600;line-height:1.35;padding:8px 12px;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+section.ask-sec .pin span{background:rgba(255,255,255,.94);color:#1C2627;font-size:13px;font-weight:600;line-height:1.35;padding:8px 12px;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
 section.ask-sec .pin span b{display:block;font-size:15px;font-weight:800}
 section.ask-sec .pin.p1{left:54%;top:30%}
 section.ask-sec .pin.p2{left:8%;top:62%;flex-direction:row-reverse}
-section.ask-sec .pin.p2 span{background:rgba(36,20,26,.88);color:#fff}
+section.ask-sec .pin.p2 span{background:rgba(20,35,36,.88);color:#fff}
 section.ask-sec .pin.p2 i{background:#FF8A4C;box-shadow:0 0 0 5px rgba(255,138,76,.35)}
 section.ask-sec .why{margin-top:26px;display:grid;gap:12px}
-section.ask-sec .w{background:#fff;border-radius:18px;padding:20px 20px 20px 66px;position:relative;box-shadow:0 8px 20px rgba(80,20,40,.05)}
-section.ask-sec .w .n{position:absolute;left:20px;top:20px;width:32px;height:32px;border-radius:50%;background:#24141A;color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+section.ask-sec .w{background:#fff;border-radius:18px;padding:20px 20px 20px 66px;position:relative;box-shadow:0 8px 20px rgba(18,84,88,.05)}
+section.ask-sec .w .n{position:absolute;left:20px;top:20px;width:32px;height:32px;border-radius:50%;background:#1C2627;color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
 section.ask-sec .w h3{font-size:17px;font-weight:800;letter-spacing:-.03em;line-height:1.4}
-section.ask-sec .w p{margin-top:6px;font-size:14px;color:#4A3A40;line-height:1.65}
+section.ask-sec .w p{margin-top:6px;font-size:14px;color:#3A494A;line-height:1.65}
 section.ask-sec .end{margin-top:34px;text-align:center;font-size:19px;line-height:1.6;letter-spacing:-.03em}
 section.ask-sec .end strong{font-weight:800}
 section.ask-sec .note{margin-top:16px;text-align:center}
-section.ask-sec .burn{margin-top:16px;background:#fff;border:1.5px solid #24141A;border-radius:20px;padding:20px 18px;text-align:left}
-section.ask-sec .burn .bh{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:800;letter-spacing:-.02em;color:#24141A}
+section.ask-sec .burn{margin-top:16px;background:#fff;border:1.5px solid #1C2627;border-radius:20px;padding:20px 18px;text-align:left}
+section.ask-sec .burn .bh{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:800;letter-spacing:-.02em;color:#1C2627}
 section.ask-sec .burn .bh svg{width:22px;height:22px;flex:none}
 section.ask-sec .bstep{margin-top:14px;display:flex;align-items:center;gap:6px}
-section.ask-sec .bstep span{flex:1;text-align:center;font-size:12px;font-weight:600;color:#4A3A40;background:#F3EEEF;border-radius:10px;padding:9px 2px;line-height:1.3}
-section.ask-sec .bstep span b{font-weight:800;color:#24141A}
-section.ask-sec .bstep i{flex:none;width:14px;height:2px;background:#6B1530;position:relative}
-section.ask-sec .bstep i::after{content:"";position:absolute;right:-1px;top:-3px;border:4px solid transparent;border-right:0;border-left:5px solid #6B1530}
-section.ask-sec .burn .bt{margin-top:12px;font-size:14px;color:#4A3A40;line-height:1.7}
-section.ask-sec .burn .bt b{color:#24141A;font-weight:800}
+section.ask-sec .bstep span{flex:1;text-align:center;font-size:12px;font-weight:600;color:#3A494A;background:#EEF3F3;border-radius:10px;padding:9px 2px;line-height:1.3}
+section.ask-sec .bstep span b{font-weight:800;color:#1C2627}
+section.ask-sec .bstep i{flex:none;width:14px;height:2px;background:#3AC1C9;position:relative}
+section.ask-sec .bstep i::after{content:"";position:absolute;right:-1px;top:-3px;border:4px solid transparent;border-right:0;border-left:5px solid #3AC1C9}
+section.ask-sec .burn .bt{margin-top:12px;font-size:14px;color:#3A494A;line-height:1.7}
+section.ask-sec .burn .bt b{color:#1C2627;font-weight:800}
 section.ask-sec .burn{margin-top:12px}
 section.ask-sec .bfig{display:block;width:100%;height:auto;margin-top:14px}
-section.ask-sec .bfig .bk{font-size:13px;font-weight:800;fill:#24141A}
-section.ask-sec .bfig .bs{font-size:11px;font-weight:600;fill:#7A6C71}
+section.ask-sec .bfig .bk{font-size:13px;font-weight:800;fill:#1C2627}
+section.ask-sec .bfig .bs{font-size:11px;font-weight:600;fill:#6C797A}
 section.ask-sec .bfig .bw{font-size:11.5px;font-weight:800;fill:#fff}
 section.ask-sec .bhl,section.ask-sec .bhr{opacity:.85}
 section.ask-sec .play .bhl{animation:ask-bhp 3.2s ease-in-out infinite}
 section.ask-sec .play .bhr{animation:ask-bhp 2.2s ease-in-out infinite}
 @keyframes ask-bhp{0%,100%{opacity:.6}50%{opacity:1}}
 section.ask-sec .bcap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;text-align:center}
-section.ask-sec .bcap p{font-size:12.5px;color:#7A6C71;line-height:1.45}
-section.ask-sec .bcap b{display:block;font-size:13.5px;font-weight:800;color:#24141A}
+section.ask-sec .bcap p{font-size:12.5px;color:#6C797A;line-height:1.45}
+section.ask-sec .bcap b{display:block;font-size:13.5px;font-weight:800;color:#1C2627}
 section.ask-sec .rv-up.shown{opacity:1}
-section.ask-sec .lead{margin-top:14px;font-size:15px;color:#4A3A40;line-height:1.7}
-section.ask-sec .fig{margin-top:34px;background:#fff;border-radius:20px;padding:22px 10px 18px;box-shadow:0 10px 26px rgba(80,20,40,.06)}
+section.ask-sec .lead{margin-top:14px;font-size:15px;color:#3A494A;line-height:1.7}
+section.ask-sec .fig{margin-top:34px;background:#fff;border-radius:20px;padding:22px 10px 18px;box-shadow:0 10px 26px rgba(18,84,88,.06)}
 section.ask-sec .fig svg{width:100%;height:auto;display:block;overflow:visible}
 section.ask-sec .heads{display:grid;grid-template-columns:1fr 54px 1fr;margin-top:6px}
 section.ask-sec .heads p{font-size:14.5px;font-weight:800;letter-spacing:-.02em}
-section.ask-sec .heads p span{display:block;font-size:11.5px;font-weight:500;color:#7A6C71}
-section.ask-sec .tbl{margin-top:16px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(80,20,40,.06)}
-section.ask-sec .row{display:grid;grid-template-columns:1fr 78px 1fr;align-items:center;border-top:1px solid #F2EBED}
+section.ask-sec .heads p span{display:block;font-size:11.5px;font-weight:500;color:#6C797A}
+section.ask-sec .tbl{margin-top:16px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(18,84,88,.06)}
+section.ask-sec .row{display:grid;grid-template-columns:1fr 78px 1fr;align-items:center;border-top:1px solid #EBF2F2}
 section.ask-sec .row:first-child{border-top:0}
-section.ask-sec .row div{padding:16px 8px;font-size:14px;line-height:1.45;color:#7A6C71}
-section.ask-sec .row .k{font-size:12px;font-weight:700;color:#A89BA0;background:#FBF9F9;align-self:stretch;display:flex;align-items:center;justify-content:center}
-section.ask-sec .row .me{color:#24141A;font-weight:800}
+section.ask-sec .row div{padding:16px 8px;font-size:14px;line-height:1.45;color:#6C797A}
+section.ask-sec .row .k{font-size:12px;font-weight:700;color:#9BA7A8;background:#FBF9F9;align-self:stretch;display:flex;align-items:center;justify-content:center}
+section.ask-sec .row .me{color:#1C2627;font-weight:800}
 section.ask-sec .fig .tbl{margin:16px -10px -18px;border-radius:0 0 20px 20px;box-shadow:none}
 section.ask-sec .hotglow{opacity:.55}
 section.ask-sec .play .hotglow{animation:ask-hp 3.2s ease-in-out infinite}
@@ -1181,11 +1181,11 @@ section.ask-sec .play .deep{animation:ask-dp 6s ease-in-out infinite}
 @keyframes ask-dp{0%{opacity:.05}45%,100%{opacity:1}}
 section.ask-sec .coldtxt{font-size:11px;font-weight:700;fill:#4F7499}
 section.ask-sec .warmtxt{font-size:11px;font-weight:800;fill:#fff}
-section.ask-sec .lyr{font-size:11px;fill:#7A6C71;font-weight:600}
+section.ask-sec .lyr{font-size:11px;fill:#6C797A;font-weight:600}
 @keyframes bhp{0%,100%{opacity:.6}50%{opacity:1}}
 section.ask-sec{background:#000!important;color:#fff}
 section.ask-sec .who{color:rgba(255,255,255,.55)}
-section.ask-sec .b.q{background:#3A3034}
+section.ask-sec .b.q{background:#30393A}
 section.ask-sec .ttl{color:#fff}
 section.ask-sec .ttl-top{margin-top:0;margin-bottom:40px;font-size:52px;line-height:1.1}
 section.ask-sec .lead{margin:60px 0;text-align:center;color:rgba(255,255,255,.75);font-size:22px;font-weight:300;line-height:1.6;word-break:keep-all}
@@ -1220,9 +1220,9 @@ section.ask-sec .lead + .fig{margin-top:0}
 #askSec2 .bt-wrap .bt + .bt{margin-top:12px}
 #askSec2 .bt-wrap .bt b{color:#fff;font-weight:800}
 section.ask-sec .lead b{color:#fff}
-section.ask-sec .fig{margin-top:26px;color:#24141A;text-align:center}
-section.ask-sec .tbl{color:#24141A;text-align:center}
-section.ask-sec .burn{border-color:#fff;color:#24141A}
+section.ask-sec .fig{margin-top:26px;color:#1C2627;text-align:center}
+section.ask-sec .tbl{color:#1C2627;text-align:center}
+section.ask-sec .burn{border-color:#fff;color:#1C2627}
 section.ask-sec .end{color:#fff}
 section.ask-sec .note{color:rgba(255,255,255,.45)}
 /* 사용시 꼭 알아두세요: 카드 안 보조 박스 (다크) */
@@ -1234,14 +1234,14 @@ section.ask-sec .note{color:rgba(255,255,255,.45)}
 .step-sec .pc-row{background:rgba(255,255,255,.07);color:#fff}
 .step-sec .pc-row h3 span{color:rgba(255,255,255,.55)}
 .step-sec .pc-bar{background:rgba(255,255,255,.14)}
-.step-sec .pc-bar i{background:linear-gradient(90deg,#B4466A,#8A2A45)}
+.step-sec .pc-bar i{background:linear-gradient(90deg,#61C5B7,#16ACA0)}
 .step-sec .pc-bar::after{background:#fff}
 .step-sec .pc-tk{color:rgba(255,255,255,.4)}
 .step-sec .pc-row p{color:rgba(255,255,255,.75)}
 .step-sec .pc-row p b{color:#fff}
 .step-sec .pc-time{margin-top:22px;grid-template-columns:repeat(3,1fr)}
-.step-sec .pc-time::before{left:16.6%;right:16.6%;background:linear-gradient(90deg,#B4466A,rgba(180,70,106,.25))}
-.step-sec .pc-time i{background:#141414;border-color:#B4466A}
+.step-sec .pc-time::before{left:16.6%;right:16.6%;background:linear-gradient(90deg,#61C5B7,rgba(70,173,180,.25))}
+.step-sec .pc-time i{background:#141414;border-color:#61C5B7}
 .step-sec .pc-time b{color:#fff}
 .step-sec .pc-time span{color:rgba(255,255,255,.55)}
 .step-sec .cause-card.shown .pc-bar i{transform:scaleX(1)}
@@ -1252,17 +1252,17 @@ section.ask-sec .note{color:rgba(255,255,255,.45)}
 .step-sec .sk-card h3 span{color:rgba(255,255,255,.55)}
 .step-sec .sk-card ul{border-top-color:rgba(255,255,255,.12)}
 .step-sec .sk-card li{color:#fff;border-bottom-color:rgba(255,255,255,.12)}
-.step-sec .sk-card li::before{background:#B4466A}
+.step-sec .sk-card li::before{background:#61C5B7}
 .step-sec .sk-card li span{color:rgba(255,255,255,.6)}
 .step-sec .sk-card .sk-do{color:rgba(255,255,255,.75)}
 .step-sec .sk-card .sk-do b{color:#fff}
 .step-sec .sk-card.stop{border:1.5px solid rgba(255,255,255,.85)}
 /* 사용 기간 V5 */
 .life-sec{overflow:hidden}
-.life-sec .v5-hero{position:relative;margin:28px -15px 0;height:430px;overflow:hidden;background:#1b1517}
+.life-sec .v5-hero{position:relative;margin:28px -15px 0;height:430px;overflow:hidden;background:#151B1B}
 .life-sec .v5-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;transform:scale(1.12);transition:transform 3.2s cubic-bezier(.22,1,.36,1)}
 .life-sec .v5-hero.shown img{transform:scale(1)}
-.life-sec .v5-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,15,0) 28%,rgba(20,12,15,.55) 56%,rgba(20,12,15,.92) 100%)}
+.life-sec .v5-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,19,20,0) 28%,rgba(12,19,20,.55) 56%,rgba(12,19,20,.92) 100%)}
 .life-sec .v5-ov{position:absolute;left:20px;right:20px;bottom:24px;z-index:1;display:grid;grid-template-columns:1fr 1fr;text-align:left;color:#fff}
 .life-sec .v5-ov>div{padding:0 18px 0 0}
 .life-sec .v5-ov>div+div{border-left:1px solid rgba(255,255,255,.28);padding-left:18px}
@@ -1278,7 +1278,7 @@ section.ask-sec .note{color:rgba(255,255,255,.45)}
 .life-sec .v5-msg{margin-top:26px;display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center;text-align:left}
 .life-sec .v5-msg .th{width:92px;height:92px;border-radius:16px;background:#F7F4F4;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .life-sec .v5-msg .th img{width:84px}
-.life-sec .v5-msg p{font-size:13.5px;color:#4A3A40;line-height:1.7}
+.life-sec .v5-msg p{font-size:13.5px;color:#3A494A;line-height:1.7}
 .life-sec .v5-msg b{color:#111}
 /* 필독 카드: 흰 카드로 띄움 */
 .step-sec .cause-card{margin-bottom:20px;padding:28px 18px 24px;background:#fff;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.35);color:#111}
@@ -1288,43 +1288,43 @@ section.ask-sec .note{color:rgba(255,255,255,.45)}
 .step-sec .cause-card .cause-body{color:#333}
 .step-sec .cause-card .cause-body b{color:#111}
 .step-sec .cause-card .cause-img{background:var(--bg-soft);border-radius:12px}
-.step-sec .cause-card .pc-row,.step-sec .cause-card .sk-card{background:#F6F3F4;color:#111}
+.step-sec .cause-card .pc-row,.step-sec .cause-card .sk-card{background:#F3F6F6;color:#111}
 .step-sec .cause-card .pc-row h3 span,.step-sec .cause-card .sk-card h3 span{color:var(--text-gray)}
-.step-sec .cause-card .pc-bar{background:#E6DEE1}
-.step-sec .cause-card .pc-bar::after{background:#24141A}
+.step-sec .cause-card .pc-bar{background:#DEE5E6}
+.step-sec .cause-card .pc-bar::after{background:#1C2627}
 .step-sec .cause-card .pc-tk{color:var(--text-light)}
 .step-sec .cause-card .pc-row p{color:var(--text-dark)}
 .step-sec .cause-card .pc-row p b{color:#111}
 .step-sec .cause-card .pc-time i{background:#fff}
 .step-sec .cause-card .pc-time b{color:#111}
 .step-sec .cause-card .pc-time span{color:var(--text-gray)}
-.step-sec .cause-card .sk-card h3 svg circle,.step-sec .cause-card .sk-card h3 svg path{stroke:#6B1530}
-.step-sec .cause-card .sk-card.stop h3 svg path:first-child{fill:#6B1530;stroke:none}
+.step-sec .cause-card .sk-card h3 svg circle,.step-sec .cause-card .sk-card h3 svg path{stroke:#3AC1C9}
+.step-sec .cause-card .sk-card.stop h3 svg path:first-child{fill:#3AC1C9;stroke:none}
 .step-sec .cause-card .sk-card.stop h3 svg path:last-child{stroke:#fff}
-.step-sec .cause-card .sk-card ul{border-top-color:#E4DCDF}
-.step-sec .cause-card .sk-card li{color:#111;border-bottom-color:#E4DCDF}
+.step-sec .cause-card .sk-card ul{border-top-color:#DCE3E4}
+.step-sec .cause-card .sk-card li{color:#111;border-bottom-color:#DCE3E4}
 .step-sec .cause-card .sk-card li span{color:var(--text-gray)}
 .step-sec .cause-card .sk-card .sk-do{color:var(--text-dark)}
 .step-sec .cause-card .sk-card .sk-do b{color:#111}
-.step-sec .cause-card .sk-card.stop{border-color:#24141A}
+.step-sec .cause-card .sk-card.stop{border-color:#1C2627}
 /* 필독 그래프: 계단형 */
 .step-sec .stair{background:#F4F4F4;border-radius:14px;padding:14px 12px}
 .step-sec .stair svg{display:block;width:100%;height:auto}
-.step-sec .stair .k{font-size:13px;font-weight:700;fill:#4A3A40}
+.step-sec .stair .k{font-size:13px;font-weight:700;fill:#3A494A}
 .step-sec .stair .t{font-size:13px;font-weight:800;fill:#111}
 .step-sec .stair .ar{stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 1.2s ease .3s}
 .step-sec .stair .ar:not(.b){transition-delay:1s}
 .step-sec .stair .hd{opacity:0;transition:opacity .3s 1.3s}.step-sec .stair .hd:not(.b){transition-delay:2s}
 .step-sec .cause-card.shown .stair .ar{stroke-dashoffset:0}.step-sec .cause-card.shown .stair .hd{opacity:1}
-.step-sec .stair .lg p{position:relative;padding-left:24px;margin-top:8px;font-size:13px;color:#4A3A40;line-height:1.6;text-align:left}
+.step-sec .stair .lg p{position:relative;padding-left:24px;margin-top:8px;font-size:13px;color:#3A494A;line-height:1.6;text-align:left}
 .step-sec .stair .lg b{color:#111}
-.step-sec .stair .lg i{position:absolute;left:3px;top:6px;width:10px;height:10px;border-radius:50%;background:#6B1530}
-.step-sec .stair .lg i.b{background:#B98A98}
+.step-sec .stair .lg i{position:absolute;left:3px;top:6px;width:10px;height:10px;border-radius:50%;background:#3AC1C9}
+.step-sec .stair .lg i.b{background:#8CBFC2}
 /* 불편 구분표: 바깥 박스 제거 */
 .step-sec .cause-card .sk-card,.step-sec .cause-card .sk-card.stop{background:none;border:0;border-radius:0;padding:0}
 .step-sec .cause-card .sk-card+.sk-card{margin-top:26px}
 /* 필독 카드 번호: CHECK 영문 타이틀 */
-.step-sec .cause-card .cause-no{display:block;width:auto;height:auto;border:0;border-radius:0;background:none;font-size:13px;font-weight:800;letter-spacing:.18em;color:#7A6C71}
+.step-sec .cause-card .cause-no{display:block;width:auto;height:auto;border:0;border-radius:0;background:none;font-size:13px;font-weight:800;letter-spacing:.18em;color:#6C797A}
 .step-sec .cause-card .cause-no{text-align:left}
 .step-sec .cause-card .cause-title{margin-top:6px;text-align:left}
 .step-sec .cause-card .cause-title+.cause-body{margin-top:12px}
@@ -1342,10 +1342,10 @@ section.step-sec{padding-top:0!important}
 .step-sec .icard{background:#F4F4F4;border-radius:14px;padding:16px 6px 14px;text-align:center}
 .step-sec .icard svg{width:30px;height:30px;display:block;margin:0 auto}
 .step-sec .icard b{display:block;margin-top:8px;font-size:15px;letter-spacing:-.02em;color:#111}
-.step-sec .icard span{display:block;margin-top:2px;font-size:11.5px;color:#7A6C71;line-height:1.45}
+.step-sec .icard span{display:block;margin-top:2px;font-size:11.5px;color:#6C797A;line-height:1.45}
 .step-sec .icard svg *{stroke-width:1.1}
 /* 사용 기간: 섹션 배경 이미지 + 수치만 */
-section.life-sec{background:linear-gradient(to bottom,rgba(20,14,16,.85) 0%,rgba(20,14,16,.35) 30%,rgba(20,14,16,.15) 50%,rgba(20,14,16,.45) 68%,rgba(20,14,16,.9) 100%),url('img/sub_lava2.jpg') center top / cover no-repeat,#1b1517!important;color:#fff}
+section.life-sec{background:linear-gradient(to bottom,rgba(14,20,20,.85) 0%,rgba(14,20,20,.35) 30%,rgba(14,20,20,.15) 50%,rgba(14,20,20,.45) 68%,rgba(14,20,20,.9) 100%),url('img/sub_lava2.jpg') center top / cover no-repeat,#151B1B!important;color:#fff}
 .life-sec .section-title,.life-sec .section-title strong{color:#fff}
 .life-sec .section-subtitle{color:rgba(255,255,255,.8)}
 .life-sec .section-subtitle b{color:#fff}
@@ -1364,60 +1364,67 @@ html.review .fx-memo-btn{background:#d08a00}
 /* 결과지 vs 리포트 비교 (원본 피부층 비교 자리) */
 .fx-cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
 .fx-sheet{background:#F4F4F4;border-radius:12px;padding:14px 12px;text-align:left;display:flex;flex-direction:column}
-.fx-sh-hd{font-size:12px;font-weight:800;color:#24141A;border-bottom:2px solid #24141A;padding-bottom:6px;margin-bottom:4px;letter-spacing:-.02em}
+.fx-sh-hd{font-size:12px;font-weight:800;color:#1C2627;border-bottom:2px solid #1C2627;padding-bottom:6px;margin-bottom:4px;letter-spacing:-.02em}
 .fx-sheet ul{list-style:none;margin:0;padding:0}
-.fx-sheet li{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;font-size:11.5px;padding:6px 0;border-bottom:1px dashed #DDD;color:#4A3A40}
-.fx-sheet li b{font-weight:700;color:#24141A;font-variant-numeric:tabular-nums}
+.fx-sheet li{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;font-size:11.5px;padding:6px 0;border-bottom:1px dashed #DDD;color:#3A494A}
+.fx-sheet li b{font-weight:700;color:#1C2627;font-variant-numeric:tabular-nums}
 .fx-sheet li i{all:unset;font-style:normal;font-size:10px;font-weight:700;color:#fff;border-radius:4px;padding:1px 5px;line-height:1.5}
-.fx-sheet li i.w{background:#E9383F}.fx-sheet li i.c{background:#F7873A}
-.fx-sh-q{margin-top:auto;padding-top:12px;font-size:14px;font-weight:800;color:#7A6C71;line-height:1.35;text-align:center}
-.fx-rep{border-radius:12px;overflow:hidden;background:#fff;border:1px solid #EADFE2}
+.fx-sheet li i.tg-w{background:#E9383F}.fx-sheet li i.tg-c{background:#F7873A}
+.fx-sh-q{margin-top:auto;padding-top:12px;font-size:14px;font-weight:800;color:#6C797A;line-height:1.35;text-align:center}
+.fx-rep{border-radius:12px;overflow:hidden;background:#fff;border:1px solid #DFE9EA}
 .fx-rep img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 /* 결과 큰 숫자의 + */
 .fx-plus{font-size:.9em}
 /* 계산에 넣는 것 / 넣지 않는 것 */
 .fx-io{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
-.fx-io>div{border-radius:14px;padding:16px 14px;background:#fff;color:#24141A}
+.fx-io>div{border-radius:14px;padding:16px 14px;background:#fff;color:#1C2627}
 .fx-io .out{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
 .fx-io h4{font-size:14px;font-weight:800;margin:0 0 8px;letter-spacing:-.02em}
 .fx-io ul{list-style:none;margin:0;padding:0}
 .fx-io li{position:relative;padding:4px 0 4px 18px;font-size:14px;line-height:1.5}
-.fx-io .in li::before{content:"✓";position:absolute;left:0;color:#6B1530;font-weight:800}
+.fx-io .in li::before{content:"✓";position:absolute;left:0;color:#3AC1C9;font-weight:800}
 .fx-io .out li::before{content:"–";position:absolute;left:3px;opacity:.6;font-weight:800}
 /* 연구 이력 박스 (원본 특허 그리드 자리) */
 .fx-pt figure{text-align:center}
-.fx-pt-n{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:#FAF7F8;border:1px solid var(--line);border-radius:8px;font-size:26px;font-weight:800;color:#6B1530;letter-spacing:-.03em}
+.fx-pt-n{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:#F7FAFA;border:1px solid var(--line);border-radius:8px;font-size:26px;font-weight:800;color:#3AC1C9;letter-spacing:-.03em}
 /* 신청서 (원본 Q&A 회색 톤) */
 section.fx-apply{background:#F4F4F4;padding:76px 20px 40px;text-align:center}
-.fx-form{margin-top:26px;background:#fff;border-radius:16px;padding:22px 18px;text-align:left;box-shadow:0 10px 26px rgba(80,20,40,.06)}
-.fx-form label{display:block;font-size:13.5px;font-weight:700;color:#24141A;margin:14px 0 6px}
+.fx-form{margin-top:26px;background:#fff;border-radius:16px;padding:22px 18px;text-align:left;box-shadow:0 10px 26px rgba(18,84,88,.06)}
+.fx-form label{display:block;font-size:13.5px;font-weight:700;color:#1C2627;margin:14px 0 6px}
 .fx-form>label:first-child{margin-top:0}
-.fx-sub{font-weight:500;color:#7A6C71}
-.fx-form input[type=text],.fx-form input[type=tel],.fx-form input[type=number],.fx-form select{width:100%;box-sizing:border-box;font:500 15px var(--font-sans);padding:12px 13px;border:1px solid #E2D8DB;border-radius:10px;background:#fff;color:#24141A}
-.fx-form input:focus,.fx-form select:focus{outline:2px solid #6B1530;border-color:#6B1530}
+.fx-sub{font-weight:500;color:#6C797A}
+.fx-form input[type=text],.fx-form input[type=tel],.fx-form input[type=number],.fx-form select{width:100%;box-sizing:border-box;font:500 15px var(--font-sans);padding:12px 13px;border:1px solid #D8E1E2;border-radius:10px;background:#fff;color:#1C2627}
+.fx-form input:focus,.fx-form select:focus{outline:2px solid #3AC1C9;border-color:#3AC1C9}
 .fx-two,.fx-vals{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .fx-unit{position:relative}
-.fx-unit em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:11.5px;color:#A89BA0}
+.fx-unit em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:11.5px;color:#9BA7A8}
 .fx-unit input{padding-right:50px!important}
-.fx-consent{margin-top:18px;padding-top:14px;border-top:1px solid #EADFE2;display:grid;gap:10px}
-.fx-consent label{display:grid;grid-template-columns:22px 1fr;gap:8px;margin:0;font-weight:500;font-size:13px;line-height:1.5;color:#4A3A40}
-.fx-consent input{width:18px;height:18px;margin-top:2px;accent-color:#6B1530}
+.fx-consent{margin-top:18px;padding-top:14px;border-top:1px solid #DFE9EA;display:grid;gap:10px}
+.fx-consent label{display:grid;grid-template-columns:22px 1fr;gap:8px;margin:0;font-weight:500;font-size:13px;line-height:1.5;color:#3A494A}
+.fx-consent input{width:18px;height:18px;margin-top:2px;accent-color:#3AC1C9}
 .fx-consent em{font-style:normal;font-weight:700}
-.fx-consent em.req{color:#6B1530}.fx-consent em.opt{color:#A89BA0}
-.fx-consent small{display:block;font-size:11.5px;color:#A89BA0}
-.fx-submit{margin-top:18px;width:100%;padding:16px;border:0;border-radius:12px;background:#6B1530;color:#fff;font:800 16px var(--font-sans);cursor:pointer}
-.fx-submit:disabled{background:#CFC4C7;cursor:not-allowed}
-.fx-after{margin-top:10px;font-size:12px;color:#A89BA0;text-align:center}
+.fx-consent em.req{color:#3AC1C9}.fx-consent em.opt{color:#9BA7A8}
+.fx-consent small{display:block;font-size:11.5px;color:#9BA7A8}
+.fx-submit{margin-top:18px;width:100%;padding:16px;border:0;border-radius:12px;background:#3AC1C9;color:#fff;font:800 16px var(--font-sans);cursor:pointer}
+.fx-submit:disabled{background:#C4CECF;cursor:not-allowed}
+.fx-after{margin-top:10px;font-size:12px;color:#9BA7A8;text-align:center}
 /* 하단 고정 버튼 */
 body{padding-bottom:64px}
-.fx-bar{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:480px;box-sizing:border-box;z-index:80;display:block;text-align:center;text-decoration:none;background:#6B1530;color:#fff;font:800 16px/1 var(--font-sans);padding:22px 16px calc(22px + env(safe-area-inset-bottom))}
-.fx-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,16px);opacity:0;background:#24141A;color:#fff;font-size:13px;padding:12px 16px;border-radius:12px;transition:.3s;z-index:95;pointer-events:none;max-width:90vw;text-align:center}
+.fx-bar{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:480px;box-sizing:border-box;z-index:80;display:block;text-align:center;text-decoration:none;background:#3AC1C9;color:#fff;font:800 16px/1 var(--font-sans);padding:22px 16px calc(22px + env(safe-area-inset-bottom))}
+.fx-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,16px);opacity:0;background:#1C2627;color:#fff;font-size:13px;padding:12px 16px;border-radius:12px;transition:.3s;z-index:95;pointer-events:none;max-width:90vw;text-align:center}
 .fx-toast.on{opacity:1;transform:translate(-50%,0)}
 /* 게이지: 실제 나이(0) → 샘플 +3.7세 */
 section.up1-sec .u1-thermo .hg-pin{left:42.86%!important}
 section.up1-sec .u1-thermo.shown .hg-pin{left:64%!important}
 /* 영상 자리를 정지 이미지로 */
 video[poster]:not([src]){object-fit:cover}
+</style>
+<style>
+/* 프롬에이지 리포트 민트: 자사 항목 강조는 민트, 주의·나쁨 표시는 리포트처럼 빨강·주황 유지 */
+.vb-col.my .vb-b,.ac-col.hot .ac-b{background:linear-gradient(to top,#3AC1C9,#16ACA0)!important}
+.ac2-bar.my{background:linear-gradient(90deg,#3AC1C9,#16ACA0)!important}
+.vb-col.my .vb-v,.ac-col.hot .ac-v,.ac2-row.on .ac2-top span{color:#0E8C93!important}
+.fx-pt-n,.fx-consent em.req{color:#0E8C93!important}
 </style>
 </head>
 <body>
@@ -1427,16 +1434,16 @@ video[poster]:not([src]){object-fit:cover}
 <section class="intro-sec">
   <div class="it-in">
     <img class="it-logo rv-up" src="img/logo_text_white.svg" alt="FROMAGE">
-    <p class="it-none rv-up">숫자만 잔뜩<br>적혀 있는</p>
-    <p class="it-big rv-up"><s>결과지</s><br><s>포털 검색</s><br><s>"관리하세요"</s></p>
+    <p class="it-none rv-up">"주의라고 떴는데<br>무섭습니다"</p>
+    <p class="it-big rv-up"><s>지식인에 묻기</s><br><s>"관리하라고만"</s><br><s>그냥 넘어가기</s></p>
     <i class="it-line rv-up"></i>
   </div>
-  <div class="rvnote"><b>[인트로] 원본: "쓸 때만 잠깐 따뜻한 / 핫팩·찜질기·물주머니"</b> → 고객이 지금 쓰는 '해석 수단' 세 가지에 줄을 긋는다. 리서치의 가장 아픈 지점은 "결과지에 수치는 있는데, 아무도 무슨 뜻인지 말해주지 않는다"였다.</div>
+  <div class="rvnote"><b>[인트로] 원본: "쓸 때만 잠깐 따뜻한 / 핫팩·찜질기·물주머니"</b> → 첫 줄은 대사증후군 안내문을 받은 사람의 실제 질문 "주의라고 떴는데 무섭습니다 어떡하면 좋을까요?"(지식iN 2023.08)에서 가져왔다. 줄 긋는 세 가지도 고객이 실제로 하는 일을 그들의 말로 적었다: "지식인의 힘을 빌립니다"(지식iN), "관리하라고만"(82cook), "대수롭지 않게 생각하고 그냥 넘어갔습니다"(클리앙). 근거: research/voc_1.</div>
 </section>
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-me">
-      <p class="it-only rv-up">이미 받은 검진 수치 <b>5개</b>로<br>내 몸의 <b>진짜 나이</b>를 알려주는</p>
+      <p class="it-only rv-up">"그래서 <b>괜찮은 건가요?</b>"<br>결과지 숫자 <b>5개</b>로 답해 드리는</p>
       <h1 class="it-me rv-up">대사나이<br>질병예측 리포트</h1>
     </div>
     <p class="hero-foot">* 본 리포트는 의료 진단이 아닌 건강 참고 정보입니다.<br>* 대사나이와 질환별 지수는 같은 성별·나이대의 통계와 비교한 값이며, 사람마다 다릅니다.</p>
@@ -1444,11 +1451,11 @@ video[poster]:not([src]){object-fit:cover}
   <div class="rvnote"><b>[확정 필요] 상품명</b> '질병예측'은 비의료 건강관리서비스 가이드라인상 법률 검토 대상이다. 검토 결과에 따라 "대사나이 리포트" 등으로 바꿀 수 있게 h1 한 줄만 고치면 된다.</div>
 </section>
 <section class="stop-sec">
-  <p class="stop-big stop-top rv-up">매년 같이</p>
+  <p class="stop-big stop-top rv-up">검진 받을 때마다</p>
   <div class="stop-row">
-    <figure class="stop-card rv-up"><img src="img/cz_c7.jpg" alt="밤에 스마트폰으로 검진 수치를 검색하는 손" loading="lazy"><figcaption>검색하고</figcaption></figure>
-    <figure class="stop-card rv-up"><img src="img/st_micro.jpg" alt="진료실에서 서류를 가리키는 의사의 손" loading="lazy"><figcaption>묻고</figcaption></figure>
-    <figure class="stop-card rv-up"><img src="img/st_plug.jpg" alt="서랍 속에 넣어 둔 검진 결과 봉투" loading="lazy"><figcaption>미루고</figcaption></figure>
+    <figure class="stop-card rv-up"><img src="img/cz_c7.jpg" alt="밤에 스마트폰으로 검진 수치를 검색하는 손" loading="lazy"><figcaption>지식인에 묻고</figcaption></figure>
+    <figure class="stop-card rv-up"><img src="img/st_micro.jpg" alt="진료실에서 서류를 가리키는 의사의 손" loading="lazy"><figcaption>"관리하라고만" 듣고</figcaption></figure>
+    <figure class="stop-card rv-up"><img src="img/st_plug.jpg" alt="서랍 속에 넣어 둔 검진 결과 봉투" loading="lazy"><figcaption>그냥 넘어가고</figcaption></figure>
   </div>
   <p class="stop-lead rv-up">이제 그만,</p>
   <p class="stop-big rv-up">필요한 건<br>오직 나의 대사나이</p>
@@ -1480,14 +1487,14 @@ video[poster]:not([src]){object-fit:cover}
 
 <!-- [1b-2] 고객 질문 대화 -->
 <section class="ask-sec">
-  <h2 class="ttl ttl-top rv-up">수치 5개로<br><strong>뭘 더 알 수 있죠?</strong></h2>
+  <h2 class="ttl ttl-top rv-up">"5가지 중 3가지가<br><strong>위험이라고 뜨더군요"</strong></h2>
   <div class="chat" id="askChat">
-    <p class="who r b" data-d="0">검진 받은 고객</p>
-    <p class="b q" data-d="200">결과지엔 '정상', '주의'만 적혀 있던데…<br>이걸로 뭘 더 알 수 있어요?</p>
+    <p class="who r b" data-d="0">실제 질문 · 지식iN</p>
+    <p class="b q" data-d="200">대사증후군 5가지 중 3가지가 위험이라고 뜨더군요. … 어떻게 관리해야하죠??..<br>몸이 많이 안좋다는거죠…?</p>
     <div class="typing" id="askTyping"><i></i><i></i><i></i></div>
     <p class="who b" data-d="2000">프롬에이지</p>
-    <p class="b a" data-d="2100"><b>결과지는 항목마다</b><br>기준치를 넘었는지만 알려줘요.</p>
-    <p class="b a" data-d="2900">리포트는 다섯 숫자를 함께 읽어<br><b>몸의 나이</b>로 바꿔 드려요.</p>
+    <p class="b a" data-d="2100">몇 개가 걸렸는지만 봐서는<br><b>얼마나 안 좋은지</b> 알 수 없어요.</p>
+    <p class="b a" data-d="2900">다섯 숫자를 함께 읽어<br><b>몸이 몇 살인지</b>로 바꿔 드릴게요.</p>
   </div>
 
   <p class="lead rv-up">결과지는 허리둘레·혈압·혈당을<br>하나씩 따로 판정해요.<br>프롬에이지는 다섯 수치를 함께 묶어<br>같은 성별·나이대와 비교한<br><b>대사나이</b>로 보여 드리는 방식이에요.</p>
@@ -1497,11 +1504,11 @@ video[poster]:not([src]){object-fit:cover}
       <div class="fx-sheet">
         <p class="fx-sh-hd">일반건강검진 결과</p>
         <ul>
-          <li><span>허리둘레</span><b>91</b><i class="w">주의</i></li>
-          <li><span>혈압</span><b>134/86</b><i class="w">주의</i></li>
-          <li><span>공복혈당</span><b>108</b><i class="w">주의</i></li>
-          <li><span>중성지방</span><b>162</b><i class="c">경계</i></li>
-          <li><span>HDL</span><b>43</b><i class="c">경계</i></li>
+          <li><span>허리둘레</span><b>91</b><i class="tg-w">주의</i></li>
+          <li><span>혈압</span><b>134/86</b><i class="tg-w">주의</i></li>
+          <li><span>공복혈당</span><b>108</b><i class="tg-w">주의</i></li>
+          <li><span>중성지방</span><b>162</b><i class="tg-c">경계</i></li>
+          <li><span>HDL</span><b>43</b><i class="tg-c">경계</i></li>
         </ul>
         <p class="fx-sh-q">그래서<br>괜찮은 건가요?</p>
       </div>
@@ -1510,11 +1517,11 @@ video[poster]:not([src]){object-fit:cover}
     <div class="heads"><p>검진 결과지<span>항목마다 따로 판정</span></p><i></i><p>프롬에이지 리포트<span>하나의 몸 나이로</span></p></div>
   <div class="tbl">
     <div class="row"><div>정상·주의·경계</div><div class="k">보여주는<br>것</div><div class="me">대사나이<br>+3.7세 같은 숫자</div></div>
-    <div class="row"><div>기준치 한 줄</div><div class="k">비교<br>기준</div><div class="me">같은 성별·나이대<br><small style="font-weight:500;color:#7A6C71">1,651만 명 데이터</small></div></div>
-    <div class="row"><div>"관리하세요"</div><div class="k">다음<br>할 일</div><div class="me">난이도별<br>습관 가이드</div></div>
+    <div class="row"><div>기준치 한 줄</div><div class="k">비교<br>기준</div><div class="me">같은 성별·나이대<br><small style="font-weight:500;color:#6C797A">1,651만 명 데이터</small></div></div>
+    <div class="row"><div>"관리하라고만"</div><div class="k">다음<br>할 일</div><div class="me">난이도별<br>습관 가이드</div></div>
   </div>
   </div>
-  <div class="rvnote"><b>[대화] 원본: "밴드가 하나도 안 따뜻한데요?"</b> → 의심 뱅크의 "결과지로 뭘 더 알아?"를 고객 입으로 먼저 꺼낸다. 원본의 피부층 비교 일러스트 자리는 '결과지 vs 리포트' 비교로 바꿨다. 오른쪽은 실제 샘플 리포트 화면이다. 왼쪽 수치는 이해를 돕기 위한 예시다.</div>
+  <div class="rvnote"><b>[대화] 원본: "밴드가 하나도 안 따뜻한데요?"</b> → 고객 말풍선은 23세 질문자의 실제 글이다(지식iN 70117/454161444, 2023.09, 중략 …). 고객은 "경계"보다 "N가지 중 N가지가 걸렸다", "주의라고 떴다"처럼 결과지 문구로 자기 상태를 말한다(voc_1 반복 표현). 원본의 피부층 비교 일러스트 자리는 '결과지 vs 리포트' 비교로 바꿨다. 오른쪽은 실제 샘플 리포트 화면이다. 왼쪽 수치는 이해를 돕기 위한 예시다.</div>
 </section>
 <script>
 (function(){
@@ -1574,7 +1581,7 @@ video[poster]:not([src]){object-fit:cover}
 
 <!-- [1-2] 해마다 변화 -->
 <section class="flow-sec">
-  <svg class="fl-dot" viewBox="-55 -55 110 110" aria-hidden="true"><defs><radialGradient id="flDotG" cx="0" cy="0" r="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E0476F"/><stop offset=".55" stop-color="#A3254A"/><stop offset="1" stop-color="#5A0F27"/></radialGradient><filter id="flDotGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="b1"/><feGaussianBlur in="SourceGraphic" stdDeviation="1.4" result="b2"/><feMerge><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g fill="url(#flDotG)" filter="url(#flDotGlow)"><ellipse cx="0" cy="-30" rx="15" ry="6"/><ellipse cx="0" cy="-15" rx="30" ry="6"/><ellipse cx="0" cy="0" rx="36" ry="6"/><ellipse cx="0" cy="15" rx="30" ry="6"/><ellipse cx="0" cy="30" rx="15" ry="6"/></g></svg>
+  <svg class="fl-dot" viewBox="-55 -55 110 110" aria-hidden="true"><defs><radialGradient id="flDotG" cx="0" cy="0" r="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#47D6E0"/><stop offset=".55" stop-color="#259BA3"/><stop offset="1" stop-color="#0F555A"/></radialGradient><filter id="flDotGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="4.5" result="b1"/><feGaussianBlur in="SourceGraphic" stdDeviation="1.4" result="b2"/><feMerge><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g fill="url(#flDotG)" filter="url(#flDotGlow)"><ellipse cx="0" cy="-30" rx="15" ry="6"/><ellipse cx="0" cy="-15" rx="30" ry="6"/><ellipse cx="0" cy="0" rx="36" ry="6"/><ellipse cx="0" cy="15" rx="30" ry="6"/><ellipse cx="0" cy="30" rx="15" ry="6"/></g></svg>
   <p class="fl-max rv-up"><span>EVERY</span><br><b data-count="1">1</b><span>YEAR</span></p>
   <h2 class="rs-title fl-title rv-up">해마다 다시 재는<br><strong>나의 대사나이</strong></h2>
   <div class="fl-box">
@@ -1582,16 +1589,16 @@ video[poster]:not([src]){object-fit:cover}
       <path d="M20 140h290" stroke="#555" stroke-width="1.4"/>
       <path d="M20 104h290" stroke="#bbb" stroke-width="1" stroke-dasharray="3 4"/>
       <text x="312" y="100" font-size="9.5" fill="#999" text-anchor="end">실제 나이</text>
-      <path class="rs-curve" d="M40 122C80 118 112 80 150 70" stroke="#111" stroke-width="3.5" stroke-linecap="round"/><path class="rs-curve rs-curve2" d="M150 70C200 58 250 44 290 38" stroke="#6B1530" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+      <path class="rs-curve" d="M40 122C80 118 112 80 150 70" stroke="#111" stroke-width="3.5" stroke-linecap="round"/><path class="rs-curve rs-curve2" d="M150 70C200 58 250 44 290 38" stroke="#3AC1C9" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 6"/>
       <path d="M150 62v78" stroke="#111" stroke-width="1.2" stroke-dasharray="4 4"/>
       <path d="M154 24h136M154 20v8M290 20v8" stroke="#111" stroke-width="1.4"/>
-      <circle cx="40" cy="122" r="4.5" fill="#111"/><circle cx="150" cy="70" r="5" fill="#111"/><circle cx="290" cy="38" r="5.5" fill="#6B1530"/>
-      <text x="40" y="112" font-size="11" fill="#6B5A60" font-weight="700" text-anchor="middle">−2.7세</text>
+      <circle cx="40" cy="122" r="4.5" fill="#111"/><circle cx="150" cy="70" r="5" fill="#111"/><circle cx="290" cy="38" r="5.5" fill="#3AC1C9"/>
+      <text x="40" y="112" font-size="11" fill="#5A6A6B" font-weight="700" text-anchor="middle">−2.7세</text>
       <text x="142" y="56" font-size="11" fill="#111" font-weight="700" text-anchor="middle">+3.7세</text>
-      <text x="40" y="160" font-size="11" fill="#6B5A60" text-anchor="middle">2019 검진</text>
-      <text x="150" y="160" font-size="11" fill="#6B5A60" text-anchor="middle">2020 검진</text>
-      <text x="290" y="160" font-size="11" fill="#6B1530" font-weight="700" text-anchor="middle">다음 검진</text>
-      <text x="222" y="14" font-size="11.5" fill="#6B1530" font-weight="800" text-anchor="middle">지금대로라면 +7.3세*</text>
+      <text x="40" y="160" font-size="11" fill="#5A6A6B" text-anchor="middle">2019 검진</text>
+      <text x="150" y="160" font-size="11" fill="#5A6A6B" text-anchor="middle">2020 검진</text>
+      <text x="290" y="160" font-size="11" fill="#3AC1C9" font-weight="700" text-anchor="middle">다음 검진</text>
+      <text x="222" y="14" font-size="11.5" fill="#3AC1C9" font-weight="800" text-anchor="middle">지금대로라면 +7.3세*</text>
     </svg></div>
   </div>
   <p class="rs-meta fl-meta">여러 해 검진 결과를 넣으면 대사나이가 어떻게 움직였는지,<br>지금대로라면 어디로 가는지 보여 드려요.</p>
@@ -1603,7 +1610,7 @@ video[poster]:not([src]){object-fit:cover}
 <section class="founder">
   <h2 class="fd-title rv-up">"같은 나이라도<br>몸의 나이는 다릅니다"</h2>
   <p class="fd-body rv-up">메디에이지 연구소는 2011년,<br>사람마다 다른 몸의 나이를 연구하기 위해<br>설립되었어요. <strong>국민건강보험공단 연구진과 함께</strong><br><strong>생체나이 연구를 국제 학술지에 발표</strong>해 왔죠.</p>
-  <p class="fd-body rv-up">건강검진을 받는 사람은 많지만,<br>결과지의 숫자가 내 몸에 무슨 뜻인지<br>설명을 듣는 사람은 많지 않아요.</p>
+  <p class="fd-body rv-up">"결과지를 우편으로 받고<br>아무런 설명을 못들었어요"<br>검진 뒤 올라오는 질문은 자주 이렇게 끝나요.<br><strong>"설명좀 해주세요"</strong></p>
   <p class="fd-body rv-up">그래서 이미 받은 검진 숫자만으로<br>지금 내 몸의 나이와 가장 먼저 할 일을<br>알려 드리는 리포트를 만들었습니다.</p>
   <p class="fd-sign rv-up">메디에이지 연구소</p>
   <img class="fd-word" src="img/logo_text_white.svg" alt="FROMAGE">
@@ -1614,45 +1621,56 @@ video[poster]:not([src]){object-fit:cover}
 <section class="reviews">
   <div class="rv-top">
     <p class="rv-eyebrow rv-up">REAL QUESTIONS</p>
-    <h2 class="rv-title rv-up">검진 후 사람들이 실제로 묻는 말<br><strong>#검진은_받았는데_해석이_없다</strong></h2>
+    <h2 class="rv-title rv-up">검진 뒤 사람들이 실제로 올린 말<br><strong>#그래서_괜찮은_건가요</strong></h2>
   </div>
   <div class="rv">
     <div class="rv-img rv-up" style="background-image:url('img/reviews/r06_2.jpg')"></div>
-    <div class="rv-who">건강 상담 플랫폼 공개 질문 · 2026.02</div>
-    <p class="rv-text rv-up">혈압은 120/77목표 상테는120/80 공복 혈다96 … 어케해야 할까요 그리고 <b>쉽게 해석해 주새요</b></p>
+    <div class="rv-who">지식iN 공개 질문 · 2020.11</div>
+    <p class="rv-text rv-up">건강검진부터 살빼라고 하긴 했었는데 제가 빼는 방법도 모르겠고 <b>뭘 해야될지를 모르겠어서 아무것도 못하고 있습니다.</b></p>
   </div>
   <div class="rv">
     <div class="rv-img rv-up" style="background-image:url('img/reviews/r08_4.jpg')"></div>
-    <div class="rv-who">건강 상담 플랫폼 공개 질문 · 2025.08</div>
-    <p class="rv-text rv-up">공복시혈당이109로나왔어요 <b>그래도 당뇨인가요</b></p>
-  </div>
-  <div class="rv">
-    <div class="rv-img rv-up" style="background-image:url('img/reviews/r11_1.jpg')"></div>
-    <div class="rv-who">온라인 커뮤니티 공개 글</div>
-    <p class="rv-text rv-up">친정엄마, 형제 모두 당뇨가 있어 신경이 많이 쓰이는데 … <b>괜찮은 걸까요?</b></p>
+    <div class="rv-who">지식iN 공개 질문 · 2021.11</div>
+    <p class="rv-text rv-up">일반건강검진 받았는데 결과가 정상b입니다. <b>정상a보다 안 좋은 건가요?</b></p>
   </div>
   <div class="rv">
     <div class="rv-img rv-up" style="background-image:url('img/reviews/r15_1.jpg')"></div>
-    <div class="rv-who">온라인 커뮤니티 공개 글</div>
-    <p class="rv-text rv-up">관리한다고 하는데 <b>작년대비 수치가 올라가는게 많이 신경쓰이네요.</b></p>
+    <div class="rv-who">지식iN 공개 질문 · 직장인 · 2024.03</div>
+    <p class="rv-text rv-up">매년 회사에서 일반 검진 받는데 재작년부터 <b>92 97 104 점점 올라가요</b> 어떻게 관리해야 될가요ㅠㅠ</p>
   </div>
-  <p class="note" style="text-align:center;margin-top:12px">※ 공개된 건강 상담 질문과 커뮤니티 글에서 발췌했으며(중략은 …), 맞춤법은 원문 그대로입니다.<br>프롬에이지 이용 후기가 아닙니다.</p>
-  <div class="rvnote"><b>[REAL REVIEWS → REAL QUESTIONS]</b> 프롬에이지 실제 이용 후기는 리서치에서 찾지 못했다. 후기를 지어내지 않고 같은 고민을 한 사람들의 공개 질문으로 사회적 증거를 만들었다. 출처: 닥터나우 Q&A(S51a·S51b), 82cook(G-S01·G-S03). 마지막 문장 앞의 "관리한다고 하는데"는 맥락을 위해 붙인 말이라 원문 확인 후 정리한다. <b>[확정 필요]</b> 공개 게시물 문장의 광고 사용 권리. 초기 신청자 후기가 모이면 원본처럼 별점 후기로 교체한다.</div>
+  <div class="rv">
+    <div class="rv-img rv-up" style="background-image:url('img/reviews/r11_1.jpg')"></div>
+    <div class="rv-who">클리앙 공개 댓글 · 2023.11</div>
+    <p class="rv-text rv-up">부모님 모두 고혈압, 당뇨 있으시고, … <b>건강검진만 하면 항상 경계에 있어요...ㅜㅜ</b></p>
+  </div>
+  <div class="rv">
+    <div class="rv-img rv-up" style="background-image:url('img/reviews/r12_3.jpg')"></div>
+    <div class="rv-who">지식iN 공개 질문 · 30대 · 2026.04</div>
+    <p class="rv-text rv-up">30대인데 심뇌혈관 나이가 50대로 <b>20살이나 높게 나왔어요ㅠ</b> … 관리하면 괜찮을까요..?</p>
+  </div>
+  <div class="rv">
+    <div class="rv-img rv-up" style="background-image:url('img/reviews/r05_1.jpg')"></div>
+    <div class="rv-who">82cook 공개 글 · 50대 초 · 2023.02</div>
+    <p class="rv-text rv-up">2년전 우편으로 통보를 받고 … <b>그러고는 잊어버리고 있었어요.</b> 심각성을 몰랐던것 같아요.</p>
+  </div>
+  <p class="note" style="text-align:center;margin-top:12px">※ 네이버 지식iN·클리앙·82cook에 공개된 글에서 발췌했으며(중략은 …), 맞춤법은 원문 그대로입니다.<br>프롬에이지 이용 후기가 아닙니다.</p>
+  <div class="rvnote"><b>[REAL REVIEWS → REAL QUESTIONS]</b> 프롬에이지 실제 이용 후기는 없다. 후기를 지어내지 않고, 같은 고민을 한 사람들이 공개적으로 올린 글을 원문 그대로 옮겼다. 원본처럼 6장으로 맞췄다. 출처(위에서부터): 지식iN 8030402/374043553 · 지식iN 70101/404194371 · 지식iN 7010105/467053697 · 클리앙 park/18431609(같은 사람의 댓글 두 줄) · 지식iN 7010103/492918140 · 82cook num=3603340. 전체 원문·URL은 research/voc_1·voc_2. <b>[확정 필요]</b> 공개 게시물 문장의 광고 사용 권리 검토. 초기 신청자 후기가 모이면 원본처럼 별점 후기로 교체한다.</div>
 </section>
 
 <!-- [3] 고민 -->
 <section class="worry wc">
   <svg class="wc-flake" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="#D5DEE7" fill-opacity=".85"><circle r="6"/><circle cx="17.6" cy="3.6" r="4.2"/><circle cx="5.7" cy="17.1" r="4.2"/><circle cx="-11.9" cy="13.5" r="4.2"/><circle cx="-17.6" cy="-3.6" r="4.2"/><circle cx="-5.7" cy="-17.1" r="4.2"/><circle cx="11.9" cy="-13.5" r="4.2"/><circle cx="33.2" cy="14.0" r="3.6"/><circle cx="21.7" cy="28.7" r="3.6"/><circle cx="4.4" cy="35.7" r="3.6"/><circle cx="-14.0" cy="33.2" r="3.6"/><circle cx="-28.7" cy="21.7" r="3.6"/><circle cx="-35.7" cy="4.4" r="3.6"/><circle cx="-33.2" cy="-14.0" r="3.6"/><circle cx="-21.7" cy="-28.7" r="3.6"/><circle cx="-4.4" cy="-35.7" r="3.6"/><circle cx="14.0" cy="-33.2" r="3.6"/><circle cx="28.7" cy="-21.7" r="3.6"/><circle cx="35.7" cy="-4.4" r="3.6"/><circle cx="44.6" cy="30.5" r="3.0"/><circle cx="31.5" cy="43.9" r="3.0"/><circle cx="14.5" cy="52.0" r="3.0"/><circle cx="-4.1" cy="53.8" r="3.0"/><circle cx="-22.3" cy="49.2" r="3.0"/><circle cx="-37.8" cy="38.6" r="3.0"/><circle cx="-48.7" cy="23.4" r="3.0"/><circle cx="-53.7" cy="5.3" r="3.0"/><circle cx="-52.3" cy="-13.4" r="3.0"/><circle cx="-44.6" cy="-30.5" r="3.0"/><circle cx="-31.5" cy="-43.9" r="3.0"/><circle cx="-14.5" cy="-52.0" r="3.0"/><circle cx="4.1" cy="-53.8" r="3.0"/><circle cx="22.3" cy="-49.2" r="3.0"/><circle cx="37.8" cy="-38.6" r="3.0"/><circle cx="48.7" cy="-23.4" r="3.0"/><circle cx="53.7" cy="-5.3" r="3.0"/><circle cx="52.3" cy="13.4" r="3.0"/><circle cx="50.2" cy="51.6" r="2.4"/><circle cx="35.1" cy="62.9" r="2.4"/><circle cx="17.6" cy="69.8" r="2.4"/><circle cx="-1.1" cy="72.0" r="2.4"/><circle cx="-19.6" cy="69.3" r="2.4"/><circle cx="-36.9" cy="61.8" r="2.4"/><circle cx="-51.6" cy="50.2" r="2.4"/><circle cx="-62.9" cy="35.1" r="2.4"/><circle cx="-69.8" cy="17.6" r="2.4"/><circle cx="-72.0" cy="-1.1" r="2.4"/><circle cx="-69.3" cy="-19.6" r="2.4"/><circle cx="-61.8" cy="-36.9" r="2.4"/><circle cx="-50.2" cy="-51.6" r="2.4"/><circle cx="-35.1" cy="-62.9" r="2.4"/><circle cx="-17.6" cy="-69.8" r="2.4"/><circle cx="1.1" cy="-72.0" r="2.4"/><circle cx="19.6" cy="-69.3" r="2.4"/><circle cx="36.9" cy="-61.8" r="2.4"/><circle cx="51.6" cy="-50.2" r="2.4"/><circle cx="62.9" cy="-35.1" r="2.4"/><circle cx="69.8" cy="-17.6" r="2.4"/><circle cx="72.0" cy="1.1" r="2.4"/><circle cx="69.3" cy="19.6" r="2.4"/><circle cx="61.8" cy="36.9" r="2.4"/><circle cx="48.6" cy="75.7" r="1.8"/><circle cx="31.8" cy="84.2" r="1.8"/><circle cx="13.6" cy="89.0" r="1.8"/><circle cx="-5.2" cy="89.9" r="1.8"/><circle cx="-23.7" cy="86.8" r="1.8"/><circle cx="-41.3" cy="80.0" r="1.8"/><circle cx="-57.0" cy="69.6" r="1.8"/><circle cx="-70.2" cy="56.3" r="1.8"/><circle cx="-80.4" cy="40.4" r="1.8"/><circle cx="-87.1" cy="22.8" r="1.8"/><circle cx="-89.9" cy="4.2" r="1.8"/><circle cx="-88.8" cy="-14.5" r="1.8"/><circle cx="-83.9" cy="-32.7" r="1.8"/><circle cx="-75.2" cy="-49.4" r="1.8"/><circle cx="-63.3" cy="-64.0" r="1.8"/><circle cx="-48.6" cy="-75.7" r="1.8"/><circle cx="-31.8" cy="-84.2" r="1.8"/><circle cx="-13.6" cy="-89.0" r="1.8"/><circle cx="5.2" cy="-89.9" r="1.8"/><circle cx="23.7" cy="-86.8" r="1.8"/><circle cx="41.3" cy="-80.0" r="1.8"/><circle cx="57.0" cy="-69.6" r="1.8"/><circle cx="70.2" cy="-56.3" r="1.8"/><circle cx="80.4" cy="-40.4" r="1.8"/><circle cx="87.1" cy="-22.8" r="1.8"/><circle cx="89.9" cy="-4.2" r="1.8"/><circle cx="88.8" cy="14.5" r="1.8"/><circle cx="83.9" cy="32.7" r="1.8"/><circle cx="75.2" cy="49.4" r="1.8"/><circle cx="63.3" cy="64.0" r="1.8"/></g></svg>
-  <h2 class="section-title rv-up" style="margin-bottom:30px;font-size:44px;line-height:1.15;letter-spacing:-.03em">검진 결과 앞에서<br><strong>매년 겪는 불편함</strong></h2>
+  <h2 class="section-title rv-up" style="margin-bottom:30px;font-size:44px;line-height:1.15;letter-spacing:-.03em">결과지를 받고<br><strong>다들 이렇게 말해요</strong></h2>
   <div class="wp-list">
-    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_1.jpg" alt="회사 책상에서 검진 결과지를 보는 모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">결과지를 받은 날</span><p>작년엔 없던 <em>'주의' 표시가 하나 더</em> 생겼어요. 정상도 병도 아니라니 더 찜찜해요.</p></div></div>
-    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_2.jpg" alt="늦은 밤 스마트폰으로 검색하는 손" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">검색할수록 불안한 밤</span><p>수치를 하나씩 검색해 보는데 <em>답이 사람마다 달라요.</em> 읽을수록 더 걱정돼요.</p></div></div>
-    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_3.jpg" alt="진료실을 나서는 뒷모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">진료실을 나서며</span><p>"조금 높네요, 관리하세요." <em>무엇부터 해야 하는지</em>는 끝내 못 물어봤어요.</p></div></div>
-    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_4.jpg" alt="가족사진 액자를 바라보는 옆모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">부모님이 아프셨던 나이</span><p>아버지가 쓰러지셨던 나이가 다가와요. <em>나도 같은 길일까</em> 자꾸 생각나요.</p></div></div>
-    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_5.jpg" alt="밤 식탁의 치킨과 맥주" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">'내년부터'가 반복되는 저녁</span><p>당장 아픈 데가 없으니 <em>관리는 늘 내년으로</em> 미뤄져요.</p></div></div>
-    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_6.jpg" alt="허리띠를 채우는 손" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">허리띠 구멍이 또 하나</span><p><em>허리둘레가 늘어난 건</em> 알겠는데, 그게 몸에 무슨 뜻인지는 몰라요.</p></div></div>
+    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_1.jpg" alt="회사 책상에서 검진 결과지를 보는 모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">안내문을 받은 날</span><p>복부비만에다가 혈압은 129/80입니다 … <em>주의라고 떴는데 무섭습니다</em> 어떡하면 좋을까요?</p></div></div>
+    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_2.jpg" alt="늦은 밤 스마트폰으로 검색하는 손" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">지식인에 올린 밤</span><p>작년 건강검진 결과 입니다 <em>심각성을 모르겠어서</em> 설명좀 해주세요</p></div></div>
+    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_3.jpg" alt="진료실을 나서는 뒷모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">진료실을 나서며</span><p>관찰해보라고만..<em>늘 똑같은 말</em>인데 항상 공단 검진하면 간에 대해 관찰요 라고 해요.</p></div></div>
+    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_4.jpg" alt="가족사진 액자를 바라보는 옆모습" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">부모님을 닮을까</span><p>부모님 두분다 암환자이셨는데요 <em>저도 위험할까요?</em></p></div></div>
+    <div class="wp rv-up"><figure class="wp-img"><img src="img/wc_5.jpg" alt="밤 식탁의 치킨과 맥주" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">그냥 넘어간 저녁</span><p><em>대수롭지 않게 생각하고</em> 그냥 넘어갔습니다 단계가 심각은 아니였거든요</p></div></div>
+    <div class="wp r rv-up"><figure class="wp-img"><img src="img/wc_6.jpg" alt="허리띠를 채우는 손" loading="lazy"></figure><div class="wp-txt"><span class="wp-who">배가 좀 나왔을 뿐인데</span><p>배가 좀 나왔지만 비만은 아닌데 이런 결과가 나오니 <em>겁이 덜컥 나네요.</em></p></div></div>
   </div>
-  <div class="rvnote"><b>[몸이 차가워서 → 검진 결과 앞에서]</b> 여섯 장면은 핵심 타겟 1·2순위(경계 수치를 받은 30~50대 직장인, 가족력 보유자)의 상황에서 가져왔다. 원본의 눈송이 장식은 '데이터 점' 고리로 바꿨다.</div>
+  <p class="note" style="text-align:center;margin-top:18px">※ 네이버 지식iN·82cook·클리앙 공개 글 원문(맞춤법 그대로, 중략은 …)</p>
+  <div class="rvnote"><b>[몸이 차가워서 → 결과지를 받고]</b> 여섯 장면의 문장은 전부 실제 공개 글 원문이다. 장면 제목만 우리가 붙였다. 출처: ① 지식iN 7010103/451569982(2023.08) ② 지식iN 70117/468444922(2024.04) ③ 82cook bn=15&num=2399339(2017.08) ④ 클리앙 park/15166148(2020.07) ⑤ 클리앙 lecture/18222873(2023.08) ⑥ 지식iN 708/384670173(2021.03). ④는 가족력 공감용이다. 리포트는 가족력을 계산하지 않으므로(CHECK 02·Q11) 이 문장에 답하는 약속은 하지 않는다.</div>
 </section>
 
 <!-- [4] 영향 -->
@@ -1735,7 +1753,7 @@ video[poster]:not([src]){object-fit:cover}
   </div>
   <div class="cz-card rv-up">
     <div class="cz-head"><h3>유전자 검사는</h3><span class="cz-nk"><img src="img/nk_hotpack2.png" alt="유전자 검사 키트" loading="lazy"></span></div>
-    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6c0 12 14 12 14 24s-14 6-14 12M31 6c0 12-14 12-14 24s14 6 14 12"/><path d="M19 12h10M19 36h10M21 18h6M21 30h6"/></svg><b>타고난 성향이라 지금 몸 상태와 다를 수 있어요</b><p class="cz-q">검사 결과가 실제 생활과 반대로 나왔다는 체험기가 있어요.</p><span class="cz-src">유전자 검사 체험 기사 요약 · 2023</span></div></div>
+    <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6c0 12 14 12 14 24s-14 6-14 12M31 6c0 12-14 12-14 24s14 6 14 12"/><path d="M19 12h10M19 36h10M21 18h6M21 30h6"/></svg><b>타고난 성향이라 지금 몸 상태와 다를 수 있어요</b><p class="cz-q">“유전자검사 다른 항목들도 지금이랑 완전 정반대로 나옴...ㅎㅎ”</p><span class="cz-src">유전자 검사 이용자 · 온라인 커뮤니티 · 2024</span></div></div>
     <div class="cz-row"><div class="cz-txt"><svg class="zi" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="12" width="32" height="28" rx="3"/><path d="M8 20h32M16 8v8M32 8v8"/><path d="M15 28h4M22 28h4M29 28h4M15 34h4"/></svg><b>키트를 보내고 결과까지 기다려야 해요</b><p class="cz-q">타액을 채취해 보내고, 결과를 받기까지 약 10일이 걸렸다는 체험기가 있어요.</p><span class="cz-src">유전자 검사 체험 기사 요약 · 2023</span></div></div>
   </div>
   <div class="rvnote"><b>[물주머니·충전식·핫팩 → 공공 건강나이·건강 앱·유전자 검사]</b> 리서치의 강한 의심 #23 "공단에서 공짜로 알려주는데?", #24 "앱에서 봤는데?", #22 "유전자검사랑 뭐가 달라?"에 답한다. 비하하지 않고 공공 서비스의 장점(무료)도 적었다. 출처: App Store The건강보험 리뷰(C-S29), 디지털데일리 2022(C-S32), 아이뉴스24 2023(C-S36). 기관명·앱명은 일부러 빼고 일반명으로 썼다.</div>
@@ -1792,41 +1810,41 @@ video[poster]:not([src]){object-fit:cover}
   <h2 class="section-title rv-up">검진 수치 5개가<br><strong>나이가 되는 원리</strong></h2>
   <div class="how-list">
     <div class="how-row s1 rv-up"><div class="how-fig"><svg viewBox="0 0 400 300" role="img" aria-label="허리둘레, 혈압, 공복혈당, 중성지방, HDL 다섯 수치 카드" font-family="Pretendard,sans-serif">
-      <rect width="400" height="300" fill="#F3EFF0"/>
-      <g font-size="13" font-weight="700" fill="#24141A">
-        <rect x="40" y="38" width="320" height="38" rx="19" fill="#fff" stroke="#EADFE2"/><text x="64" y="62">허리둘레</text><text x="336" y="62" text-anchor="end" fill="#6B1530">91 cm</text>
-        <rect x="40" y="86" width="320" height="38" rx="19" fill="#fff" stroke="#EADFE2"/><text x="64" y="110">혈압</text><text x="336" y="110" text-anchor="end" fill="#6B1530">134 / 86</text>
-        <rect x="40" y="134" width="320" height="38" rx="19" fill="#fff" stroke="#EADFE2"/><text x="64" y="158">공복혈당</text><text x="336" y="158" text-anchor="end" fill="#6B1530">108</text>
-        <rect x="40" y="182" width="320" height="38" rx="19" fill="#fff" stroke="#EADFE2"/><text x="64" y="206">중성지방</text><text x="336" y="206" text-anchor="end" fill="#6B1530">162</text>
-        <rect x="40" y="230" width="320" height="38" rx="19" fill="#fff" stroke="#EADFE2"/><text x="64" y="254">HDL 콜레스테롤</text><text x="336" y="254" text-anchor="end" fill="#6B1530">43</text>
+      <rect width="400" height="300" fill="#EFF3F3"/>
+      <g font-size="13" font-weight="700" fill="#1C2627">
+        <rect x="40" y="38" width="320" height="38" rx="19" fill="#fff" stroke="#DFE9EA"/><text x="64" y="62">허리둘레</text><text x="336" y="62" text-anchor="end" fill="#3AC1C9">91 cm</text>
+        <rect x="40" y="86" width="320" height="38" rx="19" fill="#fff" stroke="#DFE9EA"/><text x="64" y="110">혈압</text><text x="336" y="110" text-anchor="end" fill="#3AC1C9">134 / 86</text>
+        <rect x="40" y="134" width="320" height="38" rx="19" fill="#fff" stroke="#DFE9EA"/><text x="64" y="158">공복혈당</text><text x="336" y="158" text-anchor="end" fill="#3AC1C9">108</text>
+        <rect x="40" y="182" width="320" height="38" rx="19" fill="#fff" stroke="#DFE9EA"/><text x="64" y="206">중성지방</text><text x="336" y="206" text-anchor="end" fill="#3AC1C9">162</text>
+        <rect x="40" y="230" width="320" height="38" rx="19" fill="#fff" stroke="#DFE9EA"/><text x="64" y="254">HDL 콜레스테롤</text><text x="336" y="254" text-anchor="end" fill="#3AC1C9">43</text>
       </g>
     </svg></div><div class="how-txt"><span class="how-no">STEP 01</span><h3>다섯 수치 읽기</h3><p>허리둘레·혈압·공복혈당·중성지방·HDL,<br>대사증후군을 판단하는 다섯 지표를 읽어요.</p></div></div>
     <div class="how-row s2 rv-up"><div class="how-fig"><svg viewBox="0 0 400 300" role="img" aria-label="같은 성별·나이대 분포 곡선 위에서 내 위치를 표시한 그림" font-family="Pretendard,sans-serif">
-      <rect width="400" height="300" fill="#F3EFF0"/>
-      <g fill="#D9CDD1">
+      <rect width="400" height="300" fill="#EFF3F3"/>
+      <g fill="#CDD8D9">
         <circle cx="70" cy="226" r="3"/><circle cx="84" cy="220" r="3"/><circle cx="98" cy="212" r="3"/><circle cx="112" cy="200" r="3"/><circle cx="126" cy="184" r="3"/><circle cx="140" cy="164" r="3"/><circle cx="154" cy="142" r="3"/><circle cx="168" cy="120" r="3"/><circle cx="182" cy="102" r="3"/><circle cx="196" cy="92" r="3"/><circle cx="210" cy="92" r="3"/><circle cx="224" cy="102" r="3"/><circle cx="238" cy="120" r="3"/><circle cx="252" cy="142" r="3"/><circle cx="266" cy="164" r="3"/><circle cx="280" cy="184" r="3"/><circle cx="294" cy="200" r="3"/><circle cx="308" cy="212" r="3"/><circle cx="322" cy="220" r="3"/><circle cx="336" cy="226" r="3"/>
       </g>
-      <path d="M50 230C120 228 150 90 203 88S286 228 356 230" fill="none" stroke="#B98A98" stroke-width="2.5"/>
-      <path d="M40 240h320" stroke="#24141A" stroke-width="1.2"/>
-      <path d="M203 84v156" stroke="#7A6C71" stroke-width="1.2" stroke-dasharray="4 4"/>
-      <text x="203" y="262" font-size="12" fill="#7A6C71" text-anchor="middle">같은 성별·나이대 평균</text>
-      <path d="M264 162v78" stroke="#6B1530" stroke-width="2"/>
-      <circle cx="264" cy="160" r="9" fill="#6B1530"/><circle cx="264" cy="160" r="15" fill="#6B1530" fill-opacity=".18"/>
-      <rect x="226" y="112" width="76" height="26" rx="13" fill="#6B1530"/><text x="264" y="130" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">나</text>
-      <text x="200" y="46" font-size="14" font-weight="800" fill="#24141A" text-anchor="middle">1,651만 명 검진 데이터 기준</text>
+      <path d="M50 230C120 228 150 90 203 88S286 228 356 230" fill="none" stroke="#8CBFC2" stroke-width="2.5"/>
+      <path d="M40 240h320" stroke="#1C2627" stroke-width="1.2"/>
+      <path d="M203 84v156" stroke="#6C797A" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <text x="203" y="262" font-size="12" fill="#6C797A" text-anchor="middle">같은 성별·나이대 평균</text>
+      <path d="M264 162v78" stroke="#3AC1C9" stroke-width="2"/>
+      <circle cx="264" cy="160" r="9" fill="#3AC1C9"/><circle cx="264" cy="160" r="15" fill="#3AC1C9" fill-opacity=".18"/>
+      <rect x="226" y="112" width="76" height="26" rx="13" fill="#3AC1C9"/><text x="264" y="130" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">나</text>
+      <text x="200" y="46" font-size="14" font-weight="800" fill="#1C2627" text-anchor="middle">1,651만 명 검진 데이터 기준</text>
     </svg></div><div class="how-txt"><span class="how-no">STEP 02</span><h3>같은 성별·나이대와 비교</h3><p>국가건강검진 데이터로 만든 기준에서<br>내 수치가 어디쯤인지 비교해요.</p></div></div>
     <div class="how-row s3 rv-up"><div class="how-fig"><svg viewBox="0 0 400 300" role="img" aria-label="주민등록 나이 59.5세가 대사나이 63.2세로 환산된 그림" font-family="Pretendard,sans-serif">
-      <rect width="400" height="300" fill="#F3EFF0"/>
-      <rect x="30" y="80" width="140" height="120" rx="16" fill="#fff" stroke="#EADFE2"/>
-      <text x="100" y="114" font-size="13" fill="#7A6C71" text-anchor="middle">주민등록 나이</text>
-      <text x="100" y="164" font-size="40" font-weight="800" fill="#24141A" text-anchor="middle">59.5</text>
-      <text x="100" y="186" font-size="12" fill="#7A6C71" text-anchor="middle">세</text>
-      <path d="M180 140h36" stroke="#6B1530" stroke-width="3"/><polygon points="228,140 214,132 214,148" fill="#6B1530"/>
-      <rect x="236" y="70" width="140" height="140" rx="16" fill="#6B1530"/>
-      <text x="306" y="106" font-size="13" fill="#F2D9E0" text-anchor="middle">나의 대사나이</text>
+      <rect width="400" height="300" fill="#EFF3F3"/>
+      <rect x="30" y="80" width="140" height="120" rx="16" fill="#fff" stroke="#DFE9EA"/>
+      <text x="100" y="114" font-size="13" fill="#6C797A" text-anchor="middle">주민등록 나이</text>
+      <text x="100" y="164" font-size="40" font-weight="800" fill="#1C2627" text-anchor="middle">59.5</text>
+      <text x="100" y="186" font-size="12" fill="#6C797A" text-anchor="middle">세</text>
+      <path d="M180 140h36" stroke="#3AC1C9" stroke-width="3"/><polygon points="228,140 214,132 214,148" fill="#3AC1C9"/>
+      <rect x="236" y="70" width="140" height="140" rx="16" fill="#3AC1C9"/>
+      <text x="306" y="106" font-size="13" fill="#D7F1F3" text-anchor="middle">나의 대사나이</text>
       <text x="306" y="160" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">63.2</text>
-      <text x="306" y="188" font-size="13" font-weight="700" fill="#F2D9E0" text-anchor="middle">+3.7세</text>
-      <text x="200" y="250" font-size="12" fill="#7A6C71" text-anchor="middle">항목별 나이(복부비만·혈압·혈당·동맥경화)도 함께</text>
+      <text x="306" y="188" font-size="13" font-weight="700" fill="#D7F1F3" text-anchor="middle">+3.7세</text>
+      <text x="200" y="250" font-size="12" fill="#6C797A" text-anchor="middle">항목별 나이(복부비만·혈압·혈당·동맥경화)도 함께</text>
     </svg></div><div class="how-txt"><span class="how-no">STEP 03</span><h3>나이로 환산</h3><p>비교 결과를 1세 단위 나이로 바꿔<br>항목별 나이와 종합 대사나이를 보여 드려요.</p></div></div>
   </div>
   <p class="how-tech">국가건강검진 수검자 <b>16,518,532명</b> 분석 연구 기반</p>
@@ -1880,7 +1898,7 @@ video[poster]:not([src]){object-fit:cover}
 <!-- [8] 신청 전 필독 -->
 <section class="step-sec">
   <div class="step-top" role="img" aria-label="어두운 배경의 중년 남성">
-  <div class="must-ic rv-up" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#8A2A45"/><path d="M24 12v15" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><circle cx="24" cy="35" r="2.8" fill="#fff"/></svg></div>
+  <div class="must-ic rv-up" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#16ACA0"/><path d="M24 12v15" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><circle cx="24" cy="35" r="2.8" fill="#fff"/></svg></div>
   <h2 class="section-title rv-up"><strong>필독<br>신청 전 꼭 알아두세요!</strong></h2>
   </div>
   <div class="causes">
@@ -1896,15 +1914,15 @@ video[poster]:not([src]){object-fit:cover}
       <p class="cause-body">질환 지수는 같은 성별·나이대 평균보다 <b>상대적으로 얼마나 높은지</b>를 뜻해요. 평균이 100명 중 27명이라면, +24%는 약 33명 수준이라는 의미예요. <b>확률로 바꿔 읽지 마세요.</b></p>
       <div class="st-box">
       <div class="stair"><svg viewBox="0 0 400 214" role="img" aria-label="평균 27명과 +24%일 때 약 33명을 비교한 막대">
-<rect x="40" y="96" width="130" height="114" rx="4" fill="#E4DEE0"/><rect x="230" y="70" width="130" height="140" rx="4" fill="#D8D0D3"/>
+<rect x="40" y="96" width="130" height="114" rx="4" fill="#DEE4E4"/><rect x="230" y="70" width="130" height="140" rx="4" fill="#D0D7D8"/>
 <text x="105" y="160" text-anchor="middle" class="k">평균 27명</text><text x="295" y="148" text-anchor="middle" class="k">약 33명</text>
-<path class="ar" d="M120 88C160 40 230 36 280 58" fill="none" stroke="#6B1530" stroke-width="4" stroke-linecap="round"/>
-<polygon class="hd" points="292,64 276,64 284,50" fill="#6B1530"/>
+<path class="ar" d="M120 88C160 40 230 36 280 58" fill="none" stroke="#3AC1C9" stroke-width="4" stroke-linecap="round"/>
+<polygon class="hd" points="292,64 276,64 284,50" fill="#3AC1C9"/>
 <text x="200" y="30" text-anchor="middle" class="t">+24% = 평균의 1.24배</text>
-<circle cx="120" cy="90" r="5" fill="#6B1530"/>
+<circle cx="120" cy="90" r="5" fill="#3AC1C9"/>
 </svg>
 <div class="lg"><p><i></i><b>평균</b> 같은 성별·나이대 100명 중 27명에게 생기는 질환이라면</p><p><i class="b"></i><b>+24%</b> 나의 지수는 약 33명 수준이라는 뜻이에요. <b>"24% 확률로 걸린다"가 아니에요.</b></p></div></div>
-      <div class="icards"><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>상대 지수</b><span>평균과<br>비교한 값</span></div><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8 13h2M12 13h2M16 13h1M8 16.5h2"/></svg><b>가족력</b><span>계산에<br>넣지 않아요</span></div><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="7" width="15" height="13" rx="2"/><path d="M3 16V5.5A2 2 0 0 1 5 3.5h11"/><path d="M6 11h15M10 5v4M17 5v4"/></svg><b>흡연·음주</b><span>계산에<br>넣지 않아요</span></div></div>
+      <div class="icards"><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>상대 지수</b><span>평균과<br>비교한 값</span></div><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8 13h2M12 13h2M16 13h1M8 16.5h2"/></svg><b>가족력</b><span>계산에<br>넣지 않아요</span></div><div class="icard"><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="7" width="15" height="13" rx="2"/><path d="M3 16V5.5A2 2 0 0 1 5 3.5h11"/><path d="M6 11h15M10 5v4M17 5v4"/></svg><b>흡연·음주</b><span>계산에<br>넣지 않아요</span></div></div>
       </div>
     </div>
     <div class="cause-card rv-up">
@@ -1914,7 +1932,7 @@ video[poster]:not([src]){object-fit:cover}
       <div class="cause-img"><img src="img/st_bed.jpg" alt="책상 위의 닫힌 서류 폴더와 잠긴 노트북"></div>
       <div class="st-box">
   <div class="sk-card">
-    <h3><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>이렇게 약속해요</h3>
+    <h3><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.2 3 3 6-6.2"/></svg>이렇게 약속해요</h3>
     <ul>
       <li>리포트 분석과 발송에만 사용<span>신청 정보는 분석과 리포트 발송 목적으로 씁니다.</span></li>
       <li>상담 연락은 선택 동의한 분께만<span>동의하지 않아도 리포트는 그대로 받을 수 있어요.</span></li>
@@ -1923,7 +1941,7 @@ video[poster]:not([src]){object-fit:cover}
     </ul>
   </div>
   <div class="sk-card stop">
-    <h3><svg viewBox="0 0 24 24" fill="#6B1530"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>이런 경우에는 먼저 확인하세요</h3>
+    <h3><svg viewBox="0 0 24 24" fill="#3AC1C9"><path d="M10.3 3.9 1.8 18.2A2 2 0 0 0 3.5 21h17a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>이런 경우에는 먼저 확인하세요</h3>
     <ul>
       <li>가족 대신 신청할 때: 본인 동의가 꼭 필요해요</li>
       <li>고혈압·당뇨 약을 드시는 중일 때: 결과를 담당 의사와 함께 보세요</li>
@@ -1935,7 +1953,7 @@ video[poster]:not([src]){object-fit:cover}
     </div>
     <div class="cause-card rv-up">
       <span class="cause-no">CHECK 04</span>
-      <h3 class="cause-title">결과가 나쁘게 나와도<br>바꿀 수 있는 숫자예요</h3>
+      <h3 class="cause-title">"관리하면 괜찮을까요?"<br>바꿀 수 있는 숫자예요</h3>
       <p class="cause-body">대사나이는 생활습관에 따라 움직이는 숫자예요. 리포트의 쉬운 습관부터 시작하고, 걱정되는 수치는 의료기관과 상담하세요.</p>
       <div class="cause-img"><video poster="img/v_rewarm.jpg" muted playsinline preload="none" aria-label="진료실에서 상담하는 모습"></video></div>
     </div>
@@ -1999,9 +2017,9 @@ video[poster]:not([src]){object-fit:cover}
     <div class="htu-step rv-up"><div class="htu-img"><img src="img/rt_4.jpg" alt="벽 달력에 동그라미를 치는 손" loading="lazy"></div><div><span class="htu-badge">다음 검진</span><p class="htu-title">다시 재기</p><p class="htu-body">새 결과로 다시 확인해 대사나이가 줄었는지 비교해요.</p></div></div>
   </div>
   <div class="rt-rules">
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>한 번에 다 바꾸려 하지 마세요</h3><p>쉬운 습관 하나가 오래 가요. 익숙해지면 다음 단계로 넘어가세요.</p></div>
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2"/></svg>한 해보다 흐름을 보세요</h3><p>검진 전날의 식사나 수면에 따라 수치가 흔들릴 수 있어요. 여러 해의 흐름이 더 정확해요.</p></div>
-    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#6B1530" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg>걱정되는 수치는 병원과 함께</h3><p>이상 소견이 있으면 리포트와 별개로 의료기관 상담을 받으세요.</p></div>
+    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>한 번에 다 바꾸려 하지 마세요</h3><p>쉬운 습관 하나가 오래 가요. 익숙해지면 다음 단계로 넘어가세요.</p></div>
+    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2"/></svg>한 해보다 흐름을 보세요</h3><p>검진 전날의 식사나 수면에 따라 수치가 흔들릴 수 있어요. 여러 해의 흐름이 더 정확해요.</p></div>
+    <div class="card htu-warn rt-rule rv-up"><h3><svg viewBox="0 0 24 24" fill="none" stroke="#3AC1C9" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5"/></svg>걱정되는 수치는 병원과 함께</h3><p>이상 소견이 있으면 리포트와 별개로 의료기관 상담을 받으세요.</p></div>
   </div>
   <p class="note" style="text-align:center">리포트 활용 방법은 안내 예시이며, 개인마다 다를 수 있습니다.</p>
 </section>
@@ -2060,24 +2078,25 @@ video[poster]:not([src]){object-fit:cover}
 <section class="qna">
   <h2 class="section-title">궁금한 점, <strong>미리 풀어드려요</strong></h2>
   <div class="qna-list">
-    <div class="card"><strong>Q1. 새로 검사를 받아야 하나요? 아프거나 부작용이 있나요?</strong><p>새로 받는 검사는 없어요. <b>이미 받으신 건강검진 결과의 숫자 5개</b>로 분석합니다. 피를 다시 뽑거나 병원에 갈 필요가 없어요.</p></div>
+    <div class="card"><strong>Q1. 피 또 뽑아야 하나요? 검사할 때 통증과 부작용이 있나요?</strong><p>새로 받는 검사는 없어요. <b>이미 받으신 건강검진 결과의 숫자 5개</b>로 분석합니다. 피를 다시 뽑거나 병원에 갈 필요가 없어요.</p></div>
     <div class="card"><strong>Q2. 결과지를 잃어버렸어요.</strong><p>국민건강보험공단 앱이나 홈페이지의 건강검진 결과 조회에서 지난 결과를 다시 볼 수 있어요.</p></div>
     <div class="card"><strong>Q3. 비용이 드나요?</strong><p>[가격 정책 확정 후 작성]</p></div>
-    <div class="card"><strong>Q4. 무료라면, 왜 무료인가요?</strong><p>[비용을 누가 부담하는지, 어떤 목적인지 한 문장으로 작성]</p></div>
-    <div class="card"><strong>Q5. 신청하면 보험 상담 전화가 오나요?</strong><p>[연락 정책 확정 후 작성] 상담 안내는 <b>선택 동의하신 분께만</b> 드려요. 동의하지 않아도 리포트는 그대로 받을 수 있어요.</p></div>
+    <div class="card"><strong>Q4. 세상에 공짜가 어디 있어요? 왜 무료예요?</strong><p>[비용을 누가 부담하는지, 어떤 목적인지 한 문장으로 작성]</p></div>
+    <div class="card"><strong>Q5. 전화번호 입력하고 나면 보험 가입하라고 전화 오는 거 아니에요?</strong><p>[연락 정책 확정 후 작성] 상담 안내는 <b>선택 동의하신 분께만</b> 드려요. 동의하지 않아도 리포트는 그대로 받을 수 있어요.</p></div>
     <div class="card"><strong>Q6. 제 리포트는 누가 보나요?</strong><p>[열람 범위 확정 후 작성] 결과는 신청하신 분께 보내 드립니다.</p></div>
-    <div class="card"><strong>Q7. 이 결과가 보험 가입 심사에 쓰이나요?</strong><p>[운영 주체 확인 후 작성]</p></div>
+    <div class="card"><strong>Q7. 결과가 나쁘게 나오면 보험 가입할 때 발목 잡히는 거 아니에요?</strong><p>[운영 주체 확인 후 작성]</p></div>
     <div class="card"><strong>Q8. 건강정보는 언제 지워지나요?</strong><p>[보관 기간·삭제 요청 방법 확정 후 작성]</p></div>
     <div class="card"><strong>Q9. 공공기관에서 하는 서비스인가요?</strong><p>아니요. <b>메디에이지 연구소가 분석하는 민간 서비스</b>예요. 국민건강보험공단 자료를 활용한 공동 연구에 바탕을 두고 있지만, 공단이 운영하는 서비스는 아닙니다.</p></div>
-    <div class="card"><strong>Q10. 수치 5개로 정말 암까지 알 수 있나요?</strong><p>암을 진단하지는 않아요. 대사 상태와 관련이 보고된 암종을 같은 성별·나이대 평균과 비교한 <b>상대적인 통계 지수</b>로 보여 드려요. 암 검진을 대신하지 않으니, 나이에 맞는 암 검진은 꼭 받으세요.</p></div>
-    <div class="card"><strong>Q11. 가족력이나 흡연은 반영되나요?</strong><p>반영되지 않아요. 리포트는 검진 수치 5개와 성별·나이만으로 계산해요. 가족력이 있거나 담배를 피우신다면 실제 위험은 리포트와 다를 수 있으니 의료진과 상담하세요.</p></div>
-    <div class="card"><strong>Q12. "+24%"는 24% 확률로 병에 걸린다는 뜻인가요?</strong><p>아니요. 같은 성별·나이대 평균보다 <b>상대적으로 얼마나 높은지</b>를 뜻해요. 평균 발생률이 27%라면 약 33% 수준이라는 의미예요.</p></div>
+    <div class="card"><strong>Q10. 수치 5개로 암까지요? 되긴 되는 거예요?</strong><p>암을 진단하지는 않아요. 대사 상태와 관련이 보고된 암종을 같은 성별·나이대 평균과 비교한 <b>상대적인 통계 지수</b>로 보여 드려요. 암 검진을 대신하지 않으니, 나이에 맞는 암 검진은 꼭 받으세요.</p></div>
+    <div class="card"><strong>Q11. 저희 집은 가족력이 있는데, 그것도 들어가나요? 담배는요?</strong><p>반영되지 않아요. 리포트는 검진 수치 5개와 성별·나이만으로 계산해요. 가족력이 있거나 담배를 피우신다면 실제 위험은 리포트와 다를 수 있으니 의료진과 상담하세요.</p></div>
+    <div class="card"><strong>Q12. 건강나이가 실제나이보다 많게 나왔는데 무슨 뜻이죠?</strong><p>같은 성별·나이대 사람들과 비교했을 때 <b>내 몸 상태가 몇 살 무렵 사람들과 비슷한지</b>를 뜻해요. 예를 들어 59.5세인데 대사나이가 63.2세라면, 검진 수치가 63세 무렵 평균과 비슷하다는 의미예요. 병이 있다는 뜻은 아니고, 생활습관에 따라 다시 낮아질 수 있는 숫자예요.</p></div>
+    <div class="card"><strong>Q12-2. "+24%"는 24% 확률로 병에 걸린다는 뜻인가요?</strong><p>아니요. 같은 성별·나이대 평균보다 <b>상대적으로 얼마나 높은지</b>를 뜻해요. 평균 발생률이 27%라면 약 33% 수준이라는 의미예요.</p></div>
     <div class="card"><strong>Q13. 공단에서 알려주는 건강나이와 뭐가 다른가요?</strong><p>공단 건강나이는 무료로 볼 수 있는 좋은 서비스예요. 프롬에이지는 여기에 더해 복부비만·혈압·혈당·동맥경화 <b>항목별 나이</b>, 대사 관련 암 통계 지수, <b>난이도별 습관 가이드</b>를 한 리포트로 보여 드려요.</p></div>
     <div class="card"><strong>Q14. 고혈압·당뇨 약을 먹고 있어도 되나요?</strong><p>[적용 대상 확인 후 작성] 약으로 수치가 조절되고 있다면 결과는 꼭 담당 의사와 함께 보세요.</p></div>
-    <div class="card"><strong>Q15. 결과가 나쁘게 나오면 어떻게 하나요?</strong><p>리포트에는 지금 할 수 있는 <b>가장 쉬운 습관부터</b> 난이도별 가이드가 함께 들어 있어요. 대사나이는 생활습관에 따라 바뀌는 숫자라, 다음 검진 뒤 다시 재면 변화를 확인할 수 있어요. 이상 소견이 있다면 가까운 의료기관에서 상담받으세요.</p></div>
-    <div class="card"><strong>Q16. 부모님 것도 신청할 수 있나요?</strong><p>[대리 신청 정책 확정 후 작성] 건강정보는 본인 동의가 필요한 민감정보라, 부모님 동의를 먼저 받아 주세요.</p></div>
+    <div class="card"><strong>Q15. 결과가 나쁠까봐 무서워요. 나쁘게 나오면 어떡해요?</strong><p>리포트에는 지금 할 수 있는 <b>가장 쉬운 습관부터</b> 난이도별 가이드가 함께 들어 있어요. 대사나이는 생활습관에 따라 바뀌는 숫자라, 다음 검진 뒤 다시 재면 변화를 확인할 수 있어요. 이상 소견이 있다면 가까운 의료기관에서 상담받으세요.</p></div>
+    <div class="card"><strong>Q16. 부모님은 물어봐도 결과를 안 알려주세요. 부모님 것도 신청할 수 있나요?</strong><p>[대리 신청 정책 확정 후 작성] 건강정보는 본인 동의가 필요한 민감정보라, 부모님 동의를 먼저 받아 주세요.</p></div>
   </div>
-  <div class="rvnote"><b>[Q&A]</b> 리서치 의심 뱅크의 강도 4~5 항목을 질문으로 옮겼다. <b>[확정 필요]</b> 대괄호 답변 8개는 정책이 정해져야 쓸 수 있다. 특히 Q5·Q7은 확인 전에 "전화 없음", "보험 영향 없음"으로 단정하지 않는다.</div>
+  <div class="rvnote"><b>[Q&A]</b> 리서치 의심 뱅크의 강도 4~5 항목을 고객이 실제로 쓰는 말투로 바꿨다. 근거 문장: Q1 "검사할 때 통증과 부작용이 있나요?"(프롬에이지 실제 문의, 아하 2023) · Q4 "세상에 공짜가 어디있겠어요."(클리앙) · Q5 "모르고 전화번호 입력하고 나면 보험 가입하라고 전화 많이 오더라구요..."(클리앙) · Q7 "건강검진 결과로 발목을 잡을줄은 상상도 못 했습니다.."(클리앙) · Q10 "되긴되는거에요?ㄷㄷ"(클리앙) · Q11 "가족력 무시 못해요"(클리앙) · Q12 "실제나이보다 8살 많게 나왔는데 무슨뜻이죠?"(지식iN, 신규) · Q15 "결과가 나쁠까봐.공포심입니다"(클리앙) · Q16 "물어봐도 안 알려주고 미치겠네 ㅠㅠ"(더쿠). 번호는 확정 후 정리. <b>[확정 필요]</b> 대괄호 답변 8개는 정책이 정해져야 쓸 수 있다. 특히 Q5·Q7은 확인 전에 "전화 없음", "보험 영향 없음"으로 단정하지 않는다.</div>
 </section>
 
 <!-- [17] 서비스 정보 -->
